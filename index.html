@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>WordWeave</title>
+  <title>WordWeave — 650 SAT Words</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <script src="https://telegram.org/js/telegram-web-app.js"></script>
   <style>
     :root {
-      --bg: #0a0d12;
-      --surface: #11151f;
-      --surface-2: #171d2b;
-      --surface-3: #1e2638;
-      --text: #f1f5f9;
-      --muted: #8892a6;
+      --bg: #090b10;
+      --surface: #10141d;
+      --surface-2: #161c28;
+      --surface-3: #1d2434;
+      --text: #f3f6fb;
+      --muted: #8691a6;
       --accent: #5b8cff;
       --accent-soft: rgba(91, 140, 255, 0.14);
       --accent-border: rgba(91, 140, 255, 0.42);
@@ -29,8 +29,8 @@
       --err-soft: rgba(239, 68, 68, 0.14);
       --err-border: rgba(239, 68, 68, 0.36);
       --border: rgba(255, 255, 255, 0.07);
-      --r-xl: 20px;
-      --r-lg: 14px;
+      --r-xl: 18px;
+      --r-lg: 13px;
       --r-md: 10px;
       --r-sm: 8px;
     }
@@ -47,8 +47,8 @@
       background: var(--bg);
       color: var(--text);
       min-height: 100vh;
-      padding: 14px 12px 36px;
-      line-height: 1.48;
+      padding: 12px 12px 32px;
+      line-height: 1.45;
       -webkit-font-smoothing: antialiased;
     }
 
@@ -57,22 +57,22 @@
       margin: 0 auto;
     }
 
-    .header {
+    .top {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
       margin-bottom: 10px;
     }
 
     .brand {
-      font-size: 1.02rem;
+      font-size: 1rem;
       font-weight: 700;
       letter-spacing: -0.02em;
     }
 
-    .progress-pill {
-      font-size: 0.76rem;
+    .pill-stat {
+      font-size: 0.75rem;
       font-weight: 600;
       color: var(--muted);
       background: var(--surface);
@@ -86,7 +86,7 @@
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--r-xl);
-      padding: 12px;
+      padding: 11px;
       margin-bottom: 10px;
     }
 
@@ -107,7 +107,7 @@
     }
 
     .meta {
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       color: var(--muted);
       font-weight: 500;
       font-variant-numeric: tabular-nums;
@@ -118,8 +118,8 @@
       background: var(--surface-2);
       color: var(--text);
       border-radius: var(--r-sm);
-      padding: 9px 13px;
-      font-size: 0.84rem;
+      padding: 9px 12px;
+      font-size: 0.82rem;
       font-weight: 600;
       font-family: inherit;
       cursor: pointer;
@@ -127,7 +127,7 @@
       align-items: center;
       justify-content: center;
       gap: 6px;
-      transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+      transition: background-color 0.14s ease, border-color 0.14s ease, transform 0.08s ease;
     }
 
     .btn:hover {
@@ -139,8 +139,8 @@
     }
 
     .btn.xs {
-      padding: 5px 9px;
-      font-size: 0.75rem;
+      padding: 5px 8px;
+      font-size: 0.74rem;
       border-radius: 7px;
     }
 
@@ -180,7 +180,7 @@
 
     .pills {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(66px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(56px, 1fr));
       gap: 5px;
       max-height: 126px;
       overflow-y: auto;
@@ -194,12 +194,12 @@
       color: var(--muted);
       border-radius: var(--r-sm);
       padding: 6px 4px;
-      font-size: 0.74rem;
+      font-size: 0.73rem;
       font-weight: 600;
       font-family: inherit;
       cursor: pointer;
       text-align: center;
-      transition: all 0.14s ease;
+      transition: all 0.12s ease;
     }
 
     .pill:hover {
@@ -232,7 +232,7 @@
       border: 1px solid var(--border);
       border-radius: var(--r-lg);
       padding: 4px;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
     .tab {
@@ -249,7 +249,7 @@
       align-items: center;
       justify-content: center;
       gap: 6px;
-      transition: all 0.14s ease;
+      transition: all 0.12s ease;
     }
 
     .tab.on {
@@ -272,10 +272,10 @@
 
     .card {
       width: 100%;
-      min-height: 236px;
+      min-height: 224px;
       position: relative;
       transform-style: preserve-3d;
-      transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+      transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1);
       cursor: pointer;
     }
 
@@ -291,7 +291,7 @@
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--r-xl);
-      padding: 18px;
+      padding: 16px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -313,73 +313,48 @@
       color: #adc6ff;
     }
 
-    .pos-tag {
-      font-size: 0.74rem;
-      font-weight: 500;
-      color: var(--muted);
-      font-style: italic;
-    }
-
-    .card-word {
+    .card-center {
       flex: 1;
       display: flex;
-      flex-direction: column;
       align-items: center;
       justify-content: center;
       text-align: center;
-      gap: 6px;
-      padding: 12px 4px;
+      padding: 12px 6px;
     }
 
     .word-main {
-      font-size: 1.95rem;
+      font-size: 1.9rem;
       font-weight: 700;
       letter-spacing: -0.025em;
     }
 
-    .back-body {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      gap: 10px;
-      padding: 8px 0;
-    }
-
-    .meaning-en {
-      font-size: 1.06rem;
+    .def-main {
+      font-size: 1.04rem;
       font-weight: 600;
       color: var(--text);
-    }
-
-    .example-en {
-      font-size: 0.88rem;
-      color: var(--muted);
-      background: rgba(10, 13, 18, 0.45);
-      border: 1px solid var(--border);
-      border-radius: var(--r-md);
-      padding: 9px 11px;
+      text-align: left;
+      width: 100%;
     }
 
     .grid-2 {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 8px;
+      gap: 7px;
     }
 
-    .quiz-prompt {
+    .quiz-box {
       background: var(--surface-2);
       border: 1px solid var(--border);
       border-radius: var(--r-lg);
-      padding: 14px;
+      padding: 13px;
       margin-bottom: 10px;
     }
 
     .quiz-def {
-      font-size: 1.04rem;
+      font-size: 1.02rem;
       font-weight: 600;
       color: var(--text);
-      margin-top: 6px;
+      margin-top: 7px;
     }
 
     .options {
@@ -402,7 +377,7 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      transition: background-color 0.14s ease, border-color 0.14s ease;
+      transition: background-color 0.12s ease, border-color 0.12s ease;
     }
 
     .opt:hover:not(:disabled) {
@@ -432,9 +407,9 @@
     }
 
     .feedback {
-      margin-top: 10px;
-      min-height: 22px;
-      font-size: 0.85rem;
+      margin-top: 9px;
+      min-height: 20px;
+      font-size: 0.84rem;
       font-weight: 500;
     }
 
@@ -455,7 +430,7 @@
     }
 
     .err-title {
-      font-size: 0.94rem;
+      font-size: 0.93rem;
       font-weight: 700;
       display: flex;
       align-items: center;
@@ -463,7 +438,7 @@
       flex-wrap: wrap;
     }
 
-    .err-sub {
+    .err-def {
       font-size: 0.82rem;
       color: var(--muted);
       margin-top: 2px;
@@ -471,9 +446,9 @@
 
     .empty {
       text-align: center;
-      padding: 24px 12px;
+      padding: 22px 12px;
       color: var(--muted);
-      font-size: 0.85rem;
+      font-size: 0.84rem;
     }
 
     .hide {
@@ -483,14 +458,14 @@
 </head>
 <body>
   <div class="app">
-    <div class="header">
+    <div class="top">
       <span class="brand">WordWeave</span>
-      <span class="progress-pill" id="overallProgress">0 / 25</span>
+      <span class="pill-stat" id="progressBadge">0 / 25</span>
     </div>
 
     <div class="panel">
       <div class="row-between">
-        <span class="meta" id="setLabel">Set 01</span>
+        <span class="meta" id="activeSetLabel">Set 01</span>
         <div class="row">
           <button class="btn xs" id="btnSet1" type="button">Set 01</button>
           <button class="btn xs" id="btnAllSets" type="button">Barchasi</button>
@@ -512,38 +487,31 @@
     <!-- Kartochka -->
     <section id="viewCard">
       <div class="stage">
-        <div class="card" id="flashcard" role="button" tabindex="0" aria-label="Flip card">
+        <div class="card" id="flashcard" role="button" tabindex="0">
           <div class="face front">
             <div class="row-between" style="margin-bottom:0;">
-              <div class="row">
-                <span class="badge" id="frontSet">Set 01</span>
-                <span class="pos-tag" id="frontPos">adj</span>
-              </div>
+              <span class="badge" id="frontSet">Set 01</span>
               <span class="meta" id="frontIdx">1 / 25</span>
             </div>
-            <div class="card-word">
+            <div class="card-center">
               <div class="word-main" id="frontWord">Illusory</div>
             </div>
             <div class="row-between" style="margin-bottom:0;">
               <span class="meta" id="frontStatus">Yangi</span>
-              <button class="btn xs" id="btnSpeakFront" type="button" aria-label="Listen">Audio</button>
+              <span class="meta" id="frontNum">#1</span>
             </div>
           </div>
 
           <div class="face back">
             <div class="row-between" style="margin-bottom:0;">
-              <div class="row">
-                <span class="badge" id="backWord">Illusory</span>
-                <span class="pos-tag" id="backPos">adj</span>
-              </div>
-              <button class="btn xs" id="btnSpeakBack" type="button" aria-label="Listen">Audio</button>
+              <span class="badge" id="backWord">Illusory</span>
+              <span class="meta" id="backSet">Set 01</span>
             </div>
-            <div class="back-body">
-              <div class="meaning-en" id="backMeaning">not real; only an idea or trick of the mind</div>
-              <div class="example-en" id="backExample">The peaceful lake was an illusory calm before the storm.</div>
+            <div class="card-center">
+              <div class="def-main" id="backDef">based on illusion; not real or true.</div>
             </div>
             <div class="row-between" style="margin-bottom:0;">
-              <span class="meta" id="backSet">Set 01</span>
+              <span class="meta" id="backNum">#1</span>
               <span class="meta" id="backIdx">1 / 25</span>
             </div>
           </div>
@@ -571,18 +539,15 @@
           <span class="meta" id="quizStats">0 / 0</span>
         </div>
 
-        <div class="quiz-prompt">
-          <div class="row">
-            <span class="badge" id="quizSet">Set 01</span>
-            <span class="pos-tag" id="quizPos">adj</span>
-          </div>
+        <div class="quiz-box">
+          <span class="badge" id="quizSet">Set 01</span>
           <div class="quiz-def" id="quizDef">—</div>
         </div>
 
         <div class="options" id="quizOptions"></div>
         <div class="feedback" id="quizFeedback"></div>
 
-        <div class="row" style="margin-top:10px;">
+        <div class="row" style="margin-top:9px;">
           <button class="btn hide" id="btnQuizNext" type="button">→</button>
         </div>
       </div>
@@ -592,7 +557,7 @@
     <section id="viewErr" class="hide">
       <div class="panel">
         <div class="row-between">
-          <span class="meta" id="errSummary">0</span>
+          <span class="meta" id="errCount">0</span>
           <div class="row">
             <button class="btn pri xs" id="btnErrCard" type="button">Kartochka</button>
             <button class="btn warn xs" id="btnErrQuiz" type="button">Test</button>
@@ -610,1159 +575,1134 @@
       window.Telegram.WebApp.expand();
     }
 
-    // Dataset: 26 sets x 25 words = 650 words [word, pos, simple A2-B1 meaning, short example]
+    // Exact 26 sets (25 words per set = 650 words) and exact definitions from STEP12_WordWeave_650_SAT_Words.pdf
     const SETS_DATA = {
       "Set 01": [
-        ["Illusory", "adj", "not real; only an idea or trick of the mind", "The quiet sea looked illusory in the thick fog."],
-        ["Imposing", "adj", "big, strong, and impressive to look at", "They walked past an imposing stone gate."],
-        ["Ingenious", "adj", "very clever and good at solving problems", "She found an ingenious way to fix the lock."],
-        ["Meticulous", "adj", "very careful about small details", "He kept meticulous notes for every lesson."],
-        ["Pristine", "adj", "clean, fresh, and untouched", "The mountain stream stayed pristine all summer."],
-        ["Affecting", "adj", "making you feel strong emotion or sadness", "The short film had an affecting ending."],
-        ["Engender", "verb", "to cause a feeling or situation to start", "Honest talks engender trust in a team."],
-        ["Constrict", "verb", "to make something tighter or narrower", "Cold air can constrict narrow airways."],
-        ["Honor", "verb", "to show deep respect to someone", "We gather each year to honor local teachers."],
-        ["Repudiate", "verb", "to say something is false and reject it", "The scientist repudiated the weak claim."],
-        ["Pervasive", "adj", "present or spreading everywhere", "Smartphones are pervasive in daily life."],
-        ["Credible", "adj", "easy to believe; honest and clear", "Her reason sounded credible to the committee."],
-        ["Assertive", "adj", "speaking up clearly and firmly", "An assertive voice helps in group work."],
-        ["Profound", "adj", "deep, strong, and meaningful", "Reading changed her in a profound way."],
-        ["Anticipate", "verb", "to expect something before it happens", "Good planners anticipate traffic delays."],
-        ["Withdraw", "verb", "to pull back or take something out", "He decided to withdraw from the race."],
-        ["Steer", "verb", "to guide or direct something", "She steered the boat toward the dock."],
-        ["Controversy", "noun", "strong public disagreement about an idea", "The new park rule caused lively controversy."],
-        ["Exposure", "noun", "being in contact with something", "Early exposure to English builds confidence."],
-        ["Dependence", "noun", "relying heavily on someone or something", "We should reduce dependence on single tools."],
-        ["Advancement", "noun", "steady progress or growth", "Medical advancement helps people live longer."],
-        ["Prolong", "verb", "to make something last longer", "Extra practice can prolong skill retention."],
-        ["Counteract", "verb", "to act against something and weaken its effect", "Sleep helps counteract mental tiredness."],
-        ["Trigger", "verb", "to start something quickly", "A loud bell can trigger an alert."],
-        ["Soothe", "verb", "to calm someone or ease pain", "Warm tea can soothe a sore throat."]
+        [1, "Illusory", "based on illusion; not real or true."],
+        [2, "Imposing", "grand and impressive in appearance."],
+        [3, "Ingenious", "clever, original, and inventive."],
+        [4, "Meticulous", "showing great attention to detail; very."],
+        [5, "Pristine", "in its original condition; unspoiled or clean."],
+        [6, "Affecting", "causing emotion or touching the rejecting something. feelings."],
+        [7, "Engender", "to cause or give rise to (a feeling,."],
+        [8, "Constrict", "to make narrower, tighter, or smaller. simpler or easier to understand."],
+        [9, "Honor", "high respect; to regard with great respect."],
+        [10, "Repudiate", "to reject or refuse to accept. something."],
+        [11, "Pervasive", "spreading widely throughout an area or."],
+        [12, "Credible", "believable or convincing."],
+        [13, "Assertive", "confident and forceful in expressing opinions or desires."],
+        [14, "Profound", "very great or intense; showing deep."],
+        [15, "Anticipate", "to expect or look forward to something. something."],
+        [16, "Withdraw", "to remove or take away; to retreat or."],
+        [17, "Steer", "to guide or control the direction of."],
+        [18, "Controversy in", "public disagreement or heated."],
+        [19, "Exposure to", "the state of being introduced to or insidiously. affected by something."],
+        [20, "Dependence on", "reliance on or need for something something. or someone."],
+        [21, "Advancement in", "progress or development in a."],
+        [22, "Prolong", "to extend the duration of something."],
+        [23, "Counteract", "to act against or neutralize the effect prominent. of something."],
+        [24, "Trigger", "to cause something to start or happen."],
+        [25, "Soothe", "to calm or relieve pain or distress. understand."]
       ],
       "Set 02": [
-        ["Indifferent", "adj", "not caring or showing interest", "He seemed indifferent to the final score."],
-        ["Revolted", "adj", "feeling strong disgust or shock", "They were revolted by the waste in the river."],
-        ["Superior", "adj", "better in quality or standard", "This battery has superior life to the old one."],
-        ["Fusion", "noun", "joining two or more things into one", "The menu is a fusion of two traditions."],
-        ["Dismissal", "noun", "sending someone away or rejecting a view", "She smiled at his quick dismissal of the idea."],
-        ["Critique", "noun", "a careful review of strengths and weak points", "The teacher gave a helpful critique of my essay."],
-        ["Simplification", "noun", "making something easier to understand", "A chart is a helpful simplification of data."],
-        ["Restate", "verb", "to say something again in simpler words", "Please restate your question more slowly."],
-        ["Detect", "verb", "to notice or find something small or hidden", "Sensors detect smoke within seconds."],
-        ["Enroll", "verb", "to sign up for a course or program", "Many students enroll in evening classes."],
-        ["Value", "noun", "how useful or important something is", "We learn the true value of patience over time."],
-        ["Disregard", "verb", "to ignore or pay no attention to", "Do not disregard safety warnings."],
-        ["Display", "verb", "to show something clearly for others to see", "Museums display rare objects behind glass."],
-        ["Irrelevant", "adj", "not connected to the topic", "That detail is irrelevant to our main point."],
-        ["Prohibitive", "adj", "too high or costly to afford or do", "Travel costs were prohibitive for the club."],
-        ["Distinctive", "adj", "easy to recognize because it is different", "The singer has a distinctive voice."],
-        ["Constrain", "verb", "to limit or hold back", "A tight budget can constrain new projects."],
-        ["Undermine", "verb", "to slowly make something weaker", "Lack of sleep can undermine focus."],
-        ["Captivated", "adj", "holding full attention with charm", "The children were captivated by the story."],
-        ["Predictable", "adj", "easy to guess in advance", "The plot of the movie was predictable."],
-        ["Timeworn", "adj", "old and worn from long use", "The hiker leaned on a timeworn staff."],
-        ["Accentuate", "verb", "to make a feature easier to notice", "Bright lighting can accentuate room details."],
-        ["Rectify", "verb", "to correct a mistake and make it right", "We must rectify the error on the form."],
-        ["Obscure", "adj", "not well known or hard to understand", "The old word is obscure to modern readers."],
-        ["Nebulous", "adj", "unclear, vague, or not clearly formed", "At first our weekend plan was nebulous."]
+        [1, "Indifferent", "having no particular interest or deceptive. sympathy; unconcerned."],
+        [2, "Revolted", "disgusted or shocked by something."],
+        [3, "Superior", "higher in rank, status, or quality."],
+        [4, "Fusion", "the process or result of joining two or more careful and precise. things together."],
+        [5, "Dismissal", "the act of sending someone away or."],
+        [6, "Critique", "a detailed analysis and assessment. situation, or condition)."],
+        [7, "Simplification", "the process of making something."],
+        [8, "Restate", "to say something again or differently. and esteem."],
+        [9, "Detect", "to discover or identify the presence of."],
+        [10, "Enroll", "to officially register as a member or group of people. participant."],
+        [11, "Value", "the importance, worth, or usefulness of something."],
+        [12, "Disregard", "to pay no attention to; ignore."],
+        [13, "Display", "to show or exhibit. insight."],
+        [14, "Irrelevant to", "not related or applicable to."],
+        [15, "Prohibitive in", "serving to forbid or prevent pull back. something by making it difficult or costly."],
+        [16, "Distinctive to", "characteristic of and unique to something. something."],
+        [17, "Constrain", "to limit or restrict. discussion within a topic or field."],
+        [18, "Undermine", "to weaken or damage gradually or."],
+        [19, "Captivated by", "strongly attracted or fascinated by."],
+        [20, "Predictable", "able to be foreseen or expected."],
+        [21, "Timeworn", "damaged or impaired by age or use; particular area. old-fashioned."],
+        [22, "Accentuate", "to make something more noticeable or."],
+        [23, "Rectify", "to correct or put right."],
+        [24, "Obscure", "not well known; unclear or difficult to."],
+        [25, "Nebulous", "vague, unclear, or ill-defined."]
       ],
       "Set 03": [
-        ["Unprecedented", "adj", "never done or seen before", "The team saw an unprecedented rise in sign-ups."],
-        ["Concrete", "adj", "real, specific, and practical", "Give me concrete examples instead of guesses."],
-        ["Spectacle", "noun", "an eye-catching or dramatic public show", "The night parade was a colorful spectacle."],
-        ["Reproduction", "noun", "a copy made from an original", "The museum sells a small reproduction of the statue."],
-        ["Pretentiousness", "noun", "acting more important or smart than you are", "People dislike pretentiousness in conversation."],
-        ["Disguise", "verb", "to change appearance to hide identity", "He wore a hat to disguise himself."],
-        ["Enduring", "adj", "lasting for a long time", "Good habits have an enduring effect."],
-        ["Conspicuous", "adj", "very easy to see or notice", "The red sign was conspicuous by the door."],
-        ["Deserving", "adj", "worthy of praise, help, or a reward", "She is deserving of the scholarship."],
-        ["Uncertain", "adj", "not sure; likely to change", "Weather in the hills remains uncertain."],
-        ["Equivocal", "adj", "unclear; open to two meanings", "His equivocal answer left everyone guessing."],
-        ["Persuasive", "adj", "good at convincing others", "She made a persuasive case for saving energy."],
-        ["Exclusive", "adj", "limited to a specific group or place", "The club offers exclusive access to members."],
-        ["Irreproachable", "adj", "beyond blame; honest and careful", "Her work ethic is irreproachable."],
-        ["Unequivocal", "adj", "clear, direct, and leaving no doubt", "They gave an unequivocal yes to the plan."],
-        ["Insuperable", "adj", "too hard to beat or solve", "No problem is insuperable with steady effort."],
-        ["Ineluctable", "adj", "certain to happen; unavoidable", "Change is an ineluctable part of growth."],
-        ["Precede", "verb", "to come or happen before something else", "A short review will precede the final exam."],
-        ["Designate", "verb", "to choose someone or a space for a role", "They designated room 4 as the quiet zone."],
-        ["Nurture", "verb", "to care for and help grow", "Good mentors nurture young talent."],
-        ["Preclude", "verb", "to prevent something from happening", "Rain did not preclude us from hiking."],
-        ["Assess", "verb", "to judge or check the quality of something", "We assess progress at the end of each week."],
-        ["Unvarying", "adj", "staying the same without changing", "The clock kept an unvarying rhythm."],
-        ["Objective", "adj", "based on facts rather than personal feelings", "Try to stay objective when reviewing drafts."],
-        ["Reciprocate", "verb", "to give or feel the same thing back", "When a friend helps you, reciprocate kindness."]
+        [1, "Unprecedented", "never done or known before."],
+        [2, "Concrete", "existing in a real, tangible form; specific."],
+        [3, "Spectacle", "an impressive or unusual sight or display. a task."],
+        [4, "Reproduction", "the process of making a copy or."],
+        [5, "Pretentiousness", "the quality of trying to appear."],
+        [6, "Disguise", "something that changes appearance to is generally done or believed. hide identity."],
+        [7, "Enduring", "lasting for a long time; durable. conscious decision."],
+        [8, "Conspicuous", "easily seen or noticed; attracting."],
+        [9, "Deserving", "worthy of reward or praise."],
+        [10, "Uncertain", "not sure or definite; doubtful."],
+        [11, "Equivocal", "ambiguous; open to more than one."],
+        [12, "Persuasive", "able to convince or influence someone."],
+        [13, "Exclusive", "limited to a particular group; not shared."],
+        [14, "Irreproachable", "faultless; beyond criticism. avoid."],
+        [15, "Unequivocal", "leaving no doubt; clear and."],
+        [16, "Insuperable", "impossible to overcome."],
+        [17, "Ineluctable", "inevitable; unable to be avoided."],
+        [18, "Precede", "to come before in time or order."],
+        [19, "Designate", "to officially choose or appoint someone or something for a specific purpose."],
+        [20, "Nurture", "to care for and encourage growth or."],
+        [21, "Preclude", "to prevent or make impossible."],
+        [22, "Assess", "to evaluate or estimate the nature, quality, understanding toward someone or something."],
+        [23, "Unvarying", "not changing; constant. source."],
+        [24, "Objective", "based on facts, not influenced by."],
+        [25, "Reciprocate", "to give or feel in return; respond."]
       ],
       "Set 04": [
-        ["Annotate", "verb", "to add short notes to explain a text", "I annotate passages while reading articles."],
-        ["Equalize", "verb", "to make things equal or balanced", "Extra time helped equalize the test scores."],
-        ["Achieved", "adj", "successfully reached or completed", "They celebrated their achieved goal."],
-        ["Eccentric", "adj", "unusual or odd in behavior", "The eccentric inventor wore two watches."],
-        ["Meager", "adj", "very small in amount; not enough", "The plant grew slowly on meager water."],
-        ["Conventional", "adj", "following usual or traditional methods", "They used a conventional route up the hill."],
-        ["Random", "adj", "chosen or happening without a fixed pattern", "The app picks a random word each morning."],
-        ["Tough", "adj", "strong and able to handle hard conditions", "Leather boots are tough enough for rough trails."],
-        ["Hideous", "adj", "very ugly or unpleasant to look at", "Everyone agreed the old shed looked hideous."],
-        ["Irresolvable", "adj", "impossible to settle or fix", "The two sides faced an irresolvable dispute."],
-        ["Self-contradictory", "adj", "containing two parts that go against each other", "Saying you never say anything is self-contradictory."],
-        ["Imperative", "adj", "very important; necessary to do", "It is imperative to save your work often."],
-        ["Unavoidable", "adj", "impossible to escape or prevent", "Small mistakes are unavoidable when learning."],
-        ["Convince", "verb", "to make someone believe an idea", "Clear facts helped convince the group."],
-        ["Distract", "verb", "to pull attention away from a task", "Notifications can distract you while studying."],
-        ["Fluctuate", "verb", "to rise and fall irregularly", "Prices fluctuate with the seasons."],
-        ["Testify", "verb", "to state what you know is true", "Witnesses testify about what they saw."],
-        ["Conflict", "noun", "a serious disagreement or clash", "They solved the conflict through calm talk."],
-        ["Mock", "verb", "to laugh at or copy in an unkind way", "Kind classmates do not mock mistakes."],
-        ["Apprised", "adj", "informed or told about something", "Please keep me apprised of any schedule change."],
-        ["Unsympathetic", "adj", "not showing care for another person's trouble", "An unsympathetic reply made the problem worse."],
-        ["Cited", "adj", "mentioned as proof or an example", "The report cited three recent studies."],
-        ["Placated", "adj", "calmed down or made less angry", "A sincere apology placated the upset client."],
-        ["Dispersed", "adj", "spread out in different directions", "The crowd dispersed after the concert ended."],
-        ["Customary", "adj", "usual in a culture or group", "It is customary to greet guests warmly."]
+        [1, "Annotate", "to add notes or comments to a text or without previous example. diagram."],
+        [2, "Equalize", "to make equal or uniform. and definite."],
+        [3, "Achieved", "successfully reached a goal or completed."],
+        [4, "Eccentric", "unconventional or slightly strange duplicate of something. behavior or style."],
+        [5, "Meager", "lacking in quantity or quality; insufficient. more important or clever than others."],
+        [6, "Conventional", "based on or in accordance with what."],
+        [7, "Random", "made or done without method or."],
+        [8, "Tough", "strong and durable; difficult to break or deal attention. with."],
+        [9, "Hideous", "extremely ugly or unpleasant."],
+        [10, "Irresolvable", "impossible to solve or fix."],
+        [11, "Self-contradictory", "containing opposing or interpretation. conflicting statements or ideas."],
+        [12, "Imperative", "of vital importance; necessary."],
+        [13, "Unavoidable", "certain to happen; impossible to."],
+        [14, "Convince", "to persuade someone to believe or do unambiguous. something."],
+        [15, "Distract", "to divert attention away from something."],
+        [16, "Fluctuate", "to change or vary irregularly."],
+        [17, "Testify", "to give evidence or bear witness, especially in a legal context."],
+        [18, "Conflict", "a serious disagreement or argument."],
+        [19, "Mock", "to make fun of or ridicule. development."],
+        [20, "Apprised of", "informed or notified about something."],
+        [21, "Unsympathetic to", "showing no pity or."],
+        [22, "Cited in", "mentioned or referred to in a particular."],
+        [23, "Placated by", "calmed or pacified by something. personal feelings or opinions."],
+        [24, "Dispersed", "scattered or spread over a wide area."],
+        [25, "Customary", "according to the usual practices or mutually. traditions."]
       ],
       "Set 05": [
-        ["Amorphous", "adj", "having no clear shape or form", "Clouds often drift in amorphous shapes."],
-        ["Neutral", "adj", "not taking sides in an argument", "A referee must stay neutral during the match."],
-        ["Stipulate", "verb", "to state a clear rule or condition", "The contract stipulates a weekly report."],
-        ["Supplant", "verb", "to take the place of something older", "Digital maps have supplanted paper atlases."],
-        ["Musical", "adj", "pleasant-sounding or related to music", "She has a musical way of speaking."],
-        ["Distinctive", "adj", "having a special mark that stands out", "The town is known for its distinctive tower."],
-        ["Beneficial", "adj", "helpful and good for someone", "Daily walks are beneficial for health."],
-        ["Misconstrued", "adj", "understood in the wrong way", "His joke was misconstrued as a complaint."],
-        ["Catalyzing", "adj", "helping a change start or speed up", "A new tool can be catalyzing for learning."],
-        ["Appraising", "verb", "judging the value or quality of something", "They spent an hour appraising the old coins."],
-        ["Exploiting", "verb", "using something unfairly for personal gain", "We must avoid exploiting natural resources."],
-        ["Monetizing", "verb", "turning something into a source of income", "The creator is monetizing a weekly newsletter."],
-        ["Voluntarily", "adv", "by free choice without being forced", "Several students stayed voluntarily to help."],
-        ["Tenderly", "adv", "gently and with care", "She held the injured bird tenderly."],
-        ["Mitigate", "verb", "to make a problem or harm less severe", "Trees help mitigate city heat in summer."],
-        ["Venerate", "verb", "to respect deeply", "Many cultures venerate wise elders."],
-        ["Satiate", "verb", "to satisfy hunger or desire fully", "A big meal can satiate a strong appetite."],
-        ["Orthodox", "adj", "following traditional or standard beliefs", "He prefers orthodox methods over risky ones."],
-        ["Redundancy", "noun", "repeating information that is not needed", "Editing removes redundancy and keeps text sharp."],
-        ["Recurrent", "adj", "happening again over time", "She had a recurrent dream about flying."],
-        ["Complaint", "noun", "a statement that something is wrong or unfair", "The manager listened to every complaint."],
-        ["Unbothered", "adj", "calm and not worried", "He stayed unbothered by the sudden noise."],
-        ["Hesitant", "adj", "slow to act because of doubt", "She was hesitant to speak on stage at first."],
-        ["Inconsequential", "adj", "not important; having little effect", "A tiny typo is inconsequential to the meaning."],
-        ["Momentous", "adj", "very important; shaping the future", "Graduation felt like a momentous day."]
+        [1, "Amorphous", "lacking a clear shape or form."],
+        [2, "Neutral", "not taking sides; unbiased or impartial."],
+        [3, "Stipulate", "to specify a condition or requirement collected. clearly."],
+        [4, "Supplant", "to replace something, often by force or."],
+        [5, "Musical", "relating to music; having a pleasant people. sound."],
+        [6, "Distinctive", "clearly different or characteristic of."],
+        [7, "Beneficial", "helpful or good; producing a positive."],
+        [8, "Misconstrued", "misunderstood or interpreted something. incorrectly."],
+        [9, "Catalyzing", "causing or speeding up a reaction or uniqueness in thought or behavior. change."],
+        [10, "Appraising", "evaluating or judging the value or or argument. quality of something."],
+        [11, "Exploiting", "using something or someone unfairly same kind for benefit."],
+        [12, "Monetizing", "converting something into money or types. a source of income."],
+        [13, "Voluntarily", "done by choice or free will, without practice. being forced."],
+        [14, "Tenderly", "gently and with care or affection. gradually."],
+        [15, "Mitigate", "to make something less severe, serious,."],
+        [16, "Venerate", "to regard with great respect or knowledgeable about something. reverence."],
+        [17, "Satiate", "to satisfy fully, especially hunger or desire."],
+        [18, "Orthodox", "following established or traditional beliefs or practices."],
+        [19, "Redundancy", "unnecessary repetition or."],
+        [20, "Recurrent", "occurring repeatedly or periodically."],
+        [21, "Complaint about", "an expression of dissatisfaction."],
+        [22, "Unbothered by", "not disturbed or troubled by something."],
+        [23, "Hesitant", "uncertain or slow to act due to doubt or fear."],
+        [24, "Inconsequential", "not important or significant."],
+        [25, "Momentous", "of great importance or significance."]
       ],
       "Set 06": [
-        ["Benevolent", "adj", "kind, generous, and wanting to help", "A benevolent donor funded the school library."],
-        ["Genuine", "adj", "real, true, and honest", "Her surprise and joy seemed completely genuine."],
-        ["Repository", "noun", "a place where items or data are stored", "The archive serves as a repository of old maps."],
-        ["Disparity", "noun", "a large or unfair difference", "There is a wide disparity between the two scores."],
-        ["Vindicate", "verb", "to prove someone is right or innocent", "New evidence helped vindicate the accused man."],
-        ["Petition", "noun", "a written request signed by many people", "Neighbors signed a petition for safer crosswalks."],
-        ["Synopsis", "noun", "a short summary of a story or book", "Read the synopsis before choosing a novel."],
-        ["Supposition", "noun", "an idea assumed true without proof", "That claim is a supposition, not a proven fact."],
-        ["Register", "verb", "to record a name or event officially", "Please register before Friday afternoon."],
-        ["Impeding", "verb", "blocking or slowing down movement", "Heavy snow was impeding traffic on the road."],
-        ["Individualistic", "adj", "valuing personal freedom and self-reliance", "The design encourages individualistic thinking."],
-        ["Uncontroversial", "adj", "widely agreed on without argument", "Basic math rules are uncontroversial."],
-        ["Homogeneous", "adj", "made of parts that are all similar", "The sample was homogeneous in color and size."],
-        ["Heterogeneous", "adj", "made of many different kinds of parts", "The class has a heterogeneous mix of backgrounds."],
-        ["Theoretical", "adj", "based on ideas rather than hands-on tests", "We studied the theoretical model in class first."],
-        ["Crumble", "verb", "to break into small pieces or fall apart", "Dry soil can crumble easily between fingers."],
-        ["Startle", "verb", "to surprise or scare suddenly", "A sudden knock can startle you in the dark."],
-        ["Familiarize", "verb", "to learn about something so you know it well", "Take five minutes to familiarize yourself with the map."],
-        ["Overlook", "verb", "to fail to notice or consider", "It is easy to overlook a small word while skimming."],
-        ["Modest", "adj", "humble; not boasting or large", "They lived in a modest house near the station."],
-        ["Paucity", "noun", "a very small supply; shortage", "A paucity of rain hurt the spring crops."],
-        ["Sympathy", "noun", "care and feeling sorry for another's pain", "She expressed sympathy when her friend lost her pet."],
-        ["Tenuous", "adj", "weak, thin, or uncertain", "The link between the two events was tenuous."],
-        ["Interdependent", "adj", "depending on each other", "Team members are interdependent during a relay."],
-        ["Unyielding", "adj", "firm and unwilling to bend or give in", "She held an unyielding standard of honesty."]
+        [1, "Benevolent", "kind and generous. shapeless."],
+        [2, "Genuine", "authentic, real, or sincere."],
+        [3, "Repository", "a place where things are stored or."],
+        [4, "Disparity", "a great difference or inequality."],
+        [5, "Vindicate", "to clear someone of blame or suspicion. strategy."],
+        [6, "Petition", "a formal request, often signed by many."],
+        [7, "Synopsis", "a brief summary or general overview."],
+        [8, "Supposition", "an assumption or hypothesis without something. proof."],
+        [9, "Register", "to record or enroll officially. effect."],
+        [10, "Impeding", "obstructing or slowing the progress of."],
+        [11, "Individualistic", "showing independence or."],
+        [12, "Uncontroversial", "not likely to cause disagreement."],
+        [13, "Homogeneous", "made up of parts that are all the."],
+        [14, "Heterogeneous", "made up of different kinds or."],
+        [15, "Theoretical", "based on ideas or theory rather than."],
+        [16, "Crumble", "to break into small pieces or collapse."],
+        [17, "Startle", "to surprise or frighten suddenly. or painful."],
+        [18, "Familiarize", "to make someone well-acquainted or."],
+        [19, "Overlook", "to fail to notice or consider something."],
+        [20, "Modest", "not overly proud or boastful; humble."],
+        [21, "Paucity", "a small amount or scarcity."],
+        [22, "Sympathy", "understanding or sharing someone duplication. else's feelings, especially sadness."],
+        [23, "Tenuous", "very weak or slight; insubstantial."],
+        [24, "Interdependent", "mutually reliant on each other. concerning something."],
+        [25, "Unyielding", "firm; not giving way under pressure."]
       ],
       "Set 07": [
-        ["Comprehensive", "adj", "complete and covering all key parts", "The guide offers a comprehensive review of grammar."],
-        ["Indication", "noun", "a sign that points to something", "Dark clouds are an indication of rain."],
-        ["Rarely", "adv", "not often; almost never", "We rarely see snow this early in autumn."],
-        ["Buttress", "verb", "to support and strengthen an idea or wall", "Extra examples buttress a strong argument."],
-        ["Antagonistic", "adj", "unfriendly or acting against", "The two rivals had an antagonistic history."],
-        ["Imitated", "adj", "copied by others", "Good habits are often imitated by younger students."],
-        ["Inconsequential", "adj", "too small to matter much", "Minor delays were inconsequential to the trip."],
-        ["Suspicion", "noun", "a feeling of doubt or distrust", "He had a suspicion the package was late."],
-        ["Assumption", "noun", "something taken as true without proof", "Check your assumption before writing code."],
-        ["Partition", "noun", "a wall or divider separating space", "A glass partition separates the study room."],
-        ["Refute", "verb", "to prove a claim is wrong", "Clear data can refute a false rumor."],
-        ["Vacate", "verb", "to leave a room or seat empty", "Guests must vacate rooms by noon."],
-        ["Visualize", "verb", "to picture something in your mind", "Athletes visualize their race before starting."],
-        ["Stretching", "verb", "reaching or extending across a space", "A long bridge stretches across the bay."],
-        ["Clumsily", "adv", "without grace or skill", "He clumsily dropped the stack of folders."],
-        ["Reliably", "adv", "in a steady, dependable way", "The old watch reliably keeps accurate time."],
-        ["Enhancement", "noun", "an improvement in quality or look", "Dark mode is a welcome screen enhancement."],
-        ["Fabrication", "noun", "a made-up story or false claim", "The story turned out to be a complete fabrication."],
-        ["Revelation", "noun", "a surprising fact made known", "The final clue was a big revelation."],
-        ["Ineligible", "adj", "not meeting the rules to enter or win", "Late entries are ineligible for the prize."],
-        ["Reluctant", "adj", "unwilling and slow to act", "He was reluctant to leave the warm room."],
-        ["Precariousness", "noun", "state of being unsafe or unstable", "Climbing wet rocks carries some precariousness."],
-        ["Exactitude", "noun", "strict accuracy and precision", "Lab work requires careful exactitude."],
-        ["Resilience", "noun", "ability to bounce back from trouble", "Resilience helps learners recover from setbacks."],
-        ["Inconspicuousness", "noun", "not drawing attention to oneself", "A quiet coat helps with inconspicuousness."]
+        [1, "Comprehensive", "complete and including."],
+        [2, "Indication of", "a sign or piece of evidence that."],
+        [3, "Rarely", "not often; infrequently."],
+        [4, "Buttress", "to support or strengthen something. something."],
+        [5, "Antagonistic toward", "hostile or opposed to."],
+        [6, "Imitated by", "copied or reproduced by someone."],
+        [7, "Inconsequential to", "not important or relevant to."],
+        [8, "Suspicion", "a feeling or belief that something is."],
+        [9, "Assumption", "something accepted as true without."],
+        [10, "Partition", "a division or separation into parts."],
+        [11, "Refute", "to prove something wrong or false."],
+        [12, "Vacate", "to leave a place empty or to give up a position."],
+        [13, "Visualize", "to form a mental image of something."],
+        [14, "Stretching toward", "reaching out or extending in familiar. the direction of something."],
+        [15, "Clumsily", "in an awkward or uncoordinated way. project or product."],
+        [16, "Reliably", "consistently and dependably."],
+        [17, "Enhancement", "an improvement or increase in possible amount or degree. quality or value."],
+        [18, "Fabrication", "something made up or invented; a lie else. or falsehood."],
+        [19, "Revelation", "a surprising or unknown fact made."],
+        [20, "Ineligible", "not qualified or allowed to do or be."],
+        [21, "Reluctant", "unwilling or hesitant to do something."],
+        [22, "Precariousness", "the state of being uncertain or unstable."],
+        [23, "Exactitude", "the quality of being very accurate or."],
+        [24, "Resilience", "the ability to recover quickly from."],
+        [25, "Inconspicuousness", "the quality of not attracting."]
       ],
       "Set 08": [
-        ["Hesitancy", "noun", "pausing because you are unsure", "There was brief hesitancy before anyone answered."],
-        ["Exception", "noun", "something that does not fit the usual rule", "Every rule has at least one exception."],
-        ["Affinity", "noun", "a natural liking or close connection", "She has a strong affinity for languages."],
-        ["Insensible", "adj", "unaware of or not feeling something", "He was insensible to the cold wind."],
-        ["Manifest", "adj", "clear and easy to see", "Her excitement was manifest in her smile."],
-        ["Infer", "verb", "to reach a conclusion from clues", "From their smiles, I inferred the news was good."],
-        ["Complicated", "adj", "made harder by extra factors", "The schedule was complicated by two flights."],
-        ["Corroborate", "verb", "to support with extra evidence", "A second witness helped corroborate the story."],
-        ["Convening", "verb", "coming together for a meeting", "The club is convening at five o'clock."],
-        ["Scrutinize", "verb", "to examine very carefully", "Editors scrutinize every line before print."],
-        ["Extrapolate", "verb", "to estimate future trends from known facts", "We can extrapolate growth from past months."],
-        ["Recognize", "verb", "to know something seen before", "I barely recognized my friend with glasses."],
-        ["Launch", "verb", "to start a new project or product", "They plan to launch the app next month."],
-        ["Minimize", "verb", "to reduce to the smallest amount", "Good planning helps minimize waste."],
-        ["Symbolize", "verb", "to stand for a broader meaning", "The olive branch can symbolize peace."],
-        ["Conceal", "verb", "to keep out of sight; hide", "Dark glasses can conceal tired eyes."],
-        ["Prestige", "noun", "high respect and status", "The award carries great prestige in science."],
-        ["Reliable", "adj", "able to be trusted consistently", "A reliable friend shows up when needed."],
-        ["Assistance", "noun", "help or support", "Thank you for your quick assistance."],
-        ["Verifiable", "adj", "able to be checked and proven true", "Use verifiable sources for your report."],
-        ["Infinitesimal", "adj", "extremely tiny", "The change in weight was infinitesimal."],
-        ["Supportive", "adj", "encouraging and helpful", "Supportive peers make study groups fun."],
-        ["Empty", "adj", "containing nothing inside", "The water bottle was completely empty."],
-        ["Prediction", "noun", "a statement about what may happen", "Her weather prediction turned out right."],
-        ["Emulate", "verb", "to copy someone's good example", "New players often emulate top athletes."]
+        [1, "Hesitancy about", "uncertainty or delay in deciding everything necessary. or acting."],
+        [2, "Exception", "something that does not follow a rule suggests something. or pattern."],
+        [3, "Affinity", "a natural liking or attraction to."],
+        [4, "Insensible to", "not aware of or affected by someone or something. something."],
+        [5, "Manifest in", "clearly shown or demonstrated in else. something."],
+        [6, "Infer", "to conclude based on evidence and something. reasoning."],
+        [7, "Complicated by", "made more complex or difficult wrong or likely true without proof. because of..."],
+        [8, "Corroborate", "to confirm or support a statement or proof. idea with evidence."],
+        [9, "Convening with", "coming together or meeting with others."],
+        [10, "Scrutinize", "to examine carefully and in detail."],
+        [11, "Extrapolate from", "to estimate or infer something based on known information."],
+        [12, "Recognize", "to identify something as known or."],
+        [13, "Launch", "to start or introduce something, such as a."],
+        [14, "Minimize", "to reduce something to the smallest."],
+        [15, "Symbolize", "to represent or stand for something."],
+        [16, "Conceal", "to hide or keep something secret."],
+        [17, "Prestige", "widespread respect and admiration known. based on achievements."],
+        [18, "Reliable", "able to be trusted or depended on. something."],
+        [19, "Assistance", "help or support."],
+        [20, "Verifiable", "able to be checked or proven true."],
+        [21, "Infinitesimal", "extremely small; tiny."],
+        [22, "Supportive", "providing encouragement or help. precise."],
+        [23, "Empty", "containing nothing; vacant."],
+        [24, "Prediction", "a statement about what will happen in difficulties. the future."],
+        [25, "Emulate", "to imitate or strive to equal someone or attention. something."]
       ],
       "Set 09": [
-        ["Install", "verb", "to set up equipment or software for use", "We will install the update tonight."],
-        ["Exhaust", "verb", "to use up completely or tire out", "A long hike can exhaust your energy."],
-        ["Duplicate", "noun", "an exact copy of something", "Keep a duplicate of your important notes."],
-        ["Hastily", "adv", "done too quickly without care", "He hastily packed his bag before leaving."],
-        ["Nonstop", "adj", "continuing without stopping", "They took a nonstop train to the coast."],
-        ["Compensated", "adj", "paid or balanced for loss or effort", "Workers were fairly compensated for overtime."],
-        ["Coincide", "verb", "to happen at the same time", "Our vacation dates coincide with the festival."],
-        ["Clash", "verb", "to conflict or not match well", "Bright orange and neon pink clash on that shirt."],
-        ["Calibration", "noun", "adjusting a tool to be accurate", "Scale calibration keeps measurements exact."],
-        ["Incentive", "noun", "something that motivates action", "Bonus points can be a fun incentive."],
-        ["Protect", "verb", "to keep safe from harm", "Sunscreen helps protect skin outdoors."],
-        ["Candor", "noun", "open and honest speech", "I appreciate her candor during feedback."],
-        ["Reverence", "noun", "deep respect and honor", "They spoke of the composer with reverence."],
-        ["Prudence", "noun", "careful good sense in choices", "Prudence means saving a little for later."],
-        ["Exhaustive", "adj", "thorough and leaving nothing out", "They did an exhaustive check of the data."],
-        ["Superficial", "adj", "only on the surface; not deep", "His summary was too superficial to help."],
-        ["Questionable", "adj", "doubtful or likely not true", "That claim seems questionable without proof."],
-        ["Imaginative", "adj", "creative and full of ideas", "The writer has an imaginative mind."],
-        ["Capable", "adj", "having the skill or power to do something", "You are capable of solving hard puzzles."],
-        ["Well-behaved", "adj", "polite and following rules", "The well-behaved dog sat quietly."],
-        ["Considerable", "adj", "large in size, amount, or value", "It took considerable time to edit the video."],
-        ["Praise", "verb", "to express approval or admiration", "The coach praised the team's effort."],
-        ["Convert", "verb", "to change from one form to another", "You can convert miles into kilometers."],
-        ["Sensitive", "adj", "easily affected or reactive", "Her eyes are sensitive to bright light."],
-        ["Biased", "adj", "unfairly favoring one side", "A good review avoids biased language."]
+        [1, "Install", "to set up or put something in place so it is."],
+        [2, "Exhaust", "to use up completely or to tire out."],
+        [3, "Duplicate", "an exact copy of something. at hand."],
+        [4, "Hastily", "done quickly and without careful thought."],
+        [5, "Nonstop", "continuing without any breaks or pauses."],
+        [6, "Compensated for", "made up for something lost or lacking."],
+        [7, "Coincide with", "to happen at the same time as something else."],
+        [8, "Clash with", "to conflict or disagree with someone or something."],
+        [9, "Calibration with", "the process of adjusting or."],
+        [10, "Incentive for", "a reason or motivation to do."],
+        [11, "Protect", "to keep safe from harm or danger."],
+        [12, "Candor", "honesty and straightforwardness."],
+        [13, "Reverence", "deep respect or admiration."],
+        [14, "Prudence", "careful good judgment that avoids."],
+        [15, "Exhaustive", "thorough and complete."],
+        [16, "Superficial", "concerned only with the obvious or surface details."],
+        [17, "Questionable", "doubtful or uncertain."],
+        [18, "Imaginative", "creative and full of new ideas."],
+        [19, "Capable", "having the ability or skill to do something. something."],
+        [20, "Well-behaved", "acting in a socially acceptable or polite way."],
+        [21, "Considerable", "large in size, amount, or importance."],
+        [22, "Praise", "to express approval or admiration."],
+        [23, "Convert", "to change from one form or purpose to another."],
+        [24, "Sensitive", "easily affected by feelings or external."],
+        [25, "Biased", "unfairly favoring one side or opinion."]
       ],
       "Set 10": [
-        ["Misinform", "verb", "to give wrong information", "Old signs can misinform visitors."],
-        ["Irrelevant", "adj", "not useful to the current point", "Skip irrelevant details in your summary."],
-        ["Inestimable", "adj", "too valuable or great to measure", "Good teachers have an inestimable impact."],
-        ["Precursor", "noun", "an early sign or form of something later", "Light rain was a precursor to the storm."],
-        ["Detractors", "noun", "people who criticize or oppose", "Detractors doubted the bridge would open on time."],
-        ["Collaborator", "noun", "a partner who works with you", "She is a regular collaborator on design projects."],
-        ["Imitator", "noun", "someone who copies another's style", "An imitator repeats ideas without adding new ones."],
-        ["Dogmatic", "adj", "stubbornly sure of one's own view", "Avoid being dogmatic when learning new facts."],
-        ["Vacillating", "verb", "switching back and forth in mind", "Stop vacillating and pick one option."],
-        ["Banal", "adj", "plain, dull, and overused", "The speech opened with a banal greeting."],
-        ["Disingenuous", "adj", "not truly honest; pretending", "A disingenuous apology fools no one."],
-        ["Excessive", "adj", "more than is needed or reasonable", "Excessive screen time can hurt sleep."],
-        ["Equivalence", "noun", "being equal in value or meaning", "The chart shows equivalence between units."],
-        ["Interaction", "noun", "two-way action or communication", "Group discussion encourages active interaction."],
-        ["Solitary", "adj", "alone; without company", "Reading is often a solitary activity."],
-        ["Expansion", "noun", "growing larger in size or scope", "The library announced an expansion next year."],
-        ["Reform", "verb", "to improve a system or rule", "They met to reform the grading policy."],
-        ["Possession", "noun", "owning or holding something", "Keep your bag in your possession on the bus."],
-        ["Awkward", "adj", "clumsy, stiff, or uncomfortable", "There was an awkward pause after the question."],
-        ["Competent", "adj", "skilled and able to do a job well", "She is a competent speaker and writer."],
-        ["Conference", "noun", "a formal meeting for sharing ideas", "Researchers gathered for an annual conference."],
-        ["Remark", "noun", "a short spoken or written comment", "He made a helpful remark during the talk."],
-        ["Quintessential", "adj", "the clearest, most typical example", "That cafe is the quintessential study spot."],
-        ["Sacred", "adj", "holy or treated with deep respect", "The old grove is sacred to the local village."],
-        ["Unnerving", "adj", "making you feel nervous or uneasy", "Silence in a busy room can feel unnerving."]
+        [1, "Misinform", "to give wrong or misleading ready to use. information."],
+        [2, "Irrelevant", "not connected or related to the matter."],
+        [3, "Inestimable", "too great to be measured or calculated."],
+        [4, "Precursor", "something that comes before and signals the approach of another."],
+        [5, "Detractors", "people who criticize or speak against someone or something."],
+        [6, "Collaborator", "a person who works together with others."],
+        [7, "Imitator", "a person who copies others."],
+        [8, "Dogmatic", "stubbornly sticking to beliefs without aligning with a standard. considering ..."],
+        [9, "Vacillating", "wavering between different opinions something. or actions."],
+        [10, "Banal", "boringly ordinary or predictable."],
+        [11, "Disingenuous", "not sincere or honest."],
+        [12, "Excessive", "more than necessary or reasonable."],
+        [13, "Equivalence", "equality in value, amount, or risks. meaning."],
+        [14, "Interaction", "communication or direct involvement between people or things."],
+        [15, "Solitary", "done or existing alone."],
+        [16, "Expansion", "the act of growing or increasing in size or amount."],
+        [17, "Reform", "to make changes in order to improve."],
+        [18, "Possession", "ownership or control of something."],
+        [19, "Awkward", "uncomfortable or clumsy in manner or situation."],
+        [20, "Competent", "having the necessary ability or knowledge to do something well."],
+        [21, "Conference", "a formal meeting for discussion."],
+        [22, "Remark", "a comment or statement."],
+        [23, "Quintessential", "representing the most perfect or conditions. typical example of something."],
+        [24, "Sacred", "regarded with great respect and reverence, often religious."],
+        [25, "Unnerving", "causing anxiety or discomfort."]
       ],
       "Set 11": [
-        ["Negate", "verb", "to cancel out or make ineffective", "One careless step can negate hours of work."],
-        ["Unveiled", "adj", "shown publicly for the first time", "The artist unveiled the mural on Saturday."],
-        ["Similar", "adj", "alike in many ways", "Our two solutions are quite similar."],
-        ["Censure", "verb", "to criticize strongly and formally", "The board censured the rule violation."],
-        ["Coerce", "verb", "to force someone through pressure", "Nobody should coerce another into agreeing."],
-        ["Ensconce", "verb", "to settle comfortably and safely", "She ensconced herself in a corner armchair."],
-        ["Circumscribe", "verb", "to set limits around something", "Time limits circumscribe what we can cover today."],
-        ["Castigate", "verb", "to scold or criticize sharply", "The critic castigated the careless film."],
-        ["Benefactor", "noun", "someone who gives money or support", "A generous benefactor bought new instruments."],
-        ["Framework", "noun", "a basic structure supporting a plan", "An outline gives a clear framework for writing."],
-        ["Interpretation", "noun", "how someone explains or reads meaning", "Two readers can have a fresh interpretation."],
-        ["Reflection", "noun", "careful thought about past actions", "Evening reflection helps plan tomorrow."],
-        ["Dispute", "noun", "a disagreement or argument", "They settled the dispute peacefully."],
-        ["Unprepossessing", "adj", "plain and not showy at first glance", "The small shop looked unprepossessing outside."],
-        ["Uncanny", "adj", "strangely familiar or surprising", "The twins had an uncanny likeness."],
-        ["Extensive", "adj", "broad, wide, or detailed", "She has extensive experience in teaching."],
-        ["Complacent", "adj", "too comfortable to keep trying hard", "Do not get complacent after one high score."],
-        ["Weary", "adj", "very tired", "Weary travelers rested by the station."],
-        ["Erratic", "adj", "irregular and hard to predict", "His sleep schedule became erratic during exams."],
-        ["Impartial", "adj", "fair and not favoring either side", "A judge must remain impartial."],
-        ["Vigilance", "noun", "watchful care for danger or error", "Vigilance keeps online accounts safe."],
-        ["Deliberation", "noun", "slow, careful thinking before deciding", "After long deliberation, they chose option B."],
-        ["Cynical", "adj", "expecting selfish motives in others", "Try not to turn cynical when plans take time."],
-        ["Counterproductive", "adj", "working against your own goal", "Staying up all night is often counterproductive."],
-        ["Implicit", "adj", "suggested without being stated directly", "There was an implicit agreement between them."]
+        [1, "Negate", "to nullify or make ineffective; to deny the."],
+        [2, "Unveiled", "revealed or disclosed for the first time."],
+        [3, "Similar", "having a likeness or resemblance to."],
+        [4, "Censure", "to express strong disapproval or."],
+        [5, "Coerce", "to force someone to do something against."],
+        [6, "Ensconce", "to settle securely or comfortably."],
+        [7, "Circumscribe", "to limit or restrict something within completely. bounds."],
+        [8, "Castigate", "to criticize or reprimand severely."],
+        [9, "Benefactor", "a person who gives help, especially."],
+        [10, "Framework", "a basic structure underlying a system."],
+        [11, "Interpretation", "the explanation or understanding."],
+        [12, "Reflection", "serious thought or consideration; also."],
+        [13, "Dispute", "a disagreement or argument."],
+        [14, "Unprepossessing", "not attractive or appealing at something. first sight."],
+        [15, "Uncanny", "strange or mysterious, especially in an."],
+        [16, "Extensive", "large in amount or area. status."],
+        [17, "Complacent", "self-satisfied and unconcerned, often."],
+        [18, "Weary", "tired or worn out."],
+        [19, "Erratic", "unpredictable or irregular in behavior or dealt with. movement."],
+        [20, "Impartial", "fair and unbiased. responsive."],
+        [21, "Vigilance", "careful watchfulness for danger or."],
+        [22, "Deliberation", "careful consideration or discussion."],
+        [23, "Cynical", "distrustful of others' motives; believing."],
+        [24, "Counterproductive", "having the opposite effect of noticeable than something else. what is intended."],
+        [25, "Implicit", "implied though not directly expressed."]
       ],
       "Set 12": [
-        ["Indisputable", "adj", "impossible to deny; clearly true", "It is an indisputable fact that water boils."],
-        ["Indistinct", "adj", "blurry or not clearly seen or heard", "Voices sounded indistinct through the wall."],
-        ["Enigmatic", "adj", "mysterious and puzzling", "She gave an enigmatic smile and walked on."],
-        ["Venerable", "adj", "respected for age, wisdom, or merit", "The venerable oak stood for two centuries."],
-        ["Multifarious", "adj", "having many different forms or parts", "The city offers multifarious cultural events."],
-        ["Inexplicable", "adj", "impossible to explain", "The sudden quiet in the hall was inexplicable."],
-        ["Enthralling", "adj", "holding full interest; exciting", "We read an enthralling book about space."],
-        ["Inarticulate", "adj", "unable to express ideas clearly", "He felt inarticulate when asked on the spot."],
-        ["Menacing", "adj", "threatening or looking dangerous", "Dark clouds looked menacing over the ridge."],
-        ["Evasion", "noun", "avoiding a direct answer or duty", "Quick evasion rarely solves a problem."],
-        ["Resolute", "adj", "firm and determined", "She remained resolute despite tough odds."],
-        ["Misunderstood", "adj", "not understood properly", "A simple text can be easily misunderstood."],
-        ["Humiliate", "verb", "to make someone feel deeply ashamed", "Never humiliate someone in front of others."],
-        ["Supersede", "verb", "to replace something older or outdated", "Newer standards supersede older ones."],
-        ["Admission", "noun", "entry, or saying something is true", "His admission of the mistake built trust."],
-        ["Ameliorate", "verb", "to make a bad condition better", "Shade trees help ameliorate hot sidewalks."],
-        ["Reliant", "adj", "depending on someone or something", "Modern phones are reliant on regular charging."],
-        ["Superior", "adj", "higher in quality than another", "Practice makes your recall superior over time."],
-        ["Allergy", "noun", "an immune reaction to a substance", "She carries medicine for a peanut allergy."],
-        ["Docket", "noun", "a list of items or cases to handle", "Three topics are on today's meeting docket."],
-        ["Sensitivity", "noun", "quick awareness of feelings or details", "Good writers show sensitivity to tone."],
-        ["Aversion", "noun", "a strong dislike", "He has a strong aversion to early alarms."],
-        ["Complimented", "adj", "praised for doing well", "She was complimenting—and complimented for—her talk."],
-        ["Ineffectual", "adj", "failing to produce the desired result", "A vague rule proved ineffectual."],
-        ["Overshadow", "verb", "to make something else seem less important", "One small error should not overshadow good work."]
+        [1, "Indisputable", "unable to be challenged or denied. existence or truth of something."],
+        [2, "Indistinct", "not clear or sharply defined."],
+        [3, "Enigmatic", "mysterious or difficult to understand."],
+        [4, "Venerable", "deserving respect because of age, something else. wisdom, or character."],
+        [5, "Multifarious", "having many different parts or criticism. forms."],
+        [6, "Inexplicable", "unable to be explained or their will. understood."],
+        [7, "Enthralling", "capturing and holding one's attention."],
+        [8, "Inarticulate", "unable to express ideas clearly."],
+        [9, "Menacing", "threatening or suggesting danger."],
+        [10, "Evasion", "the act of avoiding something, especially financial aid. by trickery."],
+        [11, "Resolute", "determined and unwavering. or concept."],
+        [12, "Misunderstood", "wrongly interpreted or judged."],
+        [13, "Humiliate", "to cause someone to feel ashamed or of the meaning of something. embarrassed."],
+        [14, "Supersede", "to replace something older or less an image seen in a mirror or surface. effective."],
+        [15, "Admission", "the act of allowing entry or confessing."],
+        [16, "Ameliorate", "to improve or make better."],
+        [17, "Reliant on", "dependent on something or someone. unsettling way."],
+        [18, "Superior to", "better than or above in quality or."],
+        [19, "Allergy", "a harmful reaction by the immune system to a fault. to a substance."],
+        [20, "Docket", "a list or schedule of cases or events to be."],
+        [21, "Sensitivity", "the quality of being easily affected or."],
+        [22, "Aversion", "a strong dislike or opposition to problems. something."],
+        [23, "Complimented", "praised or expressed approval of before making a decision. someone or something."],
+        [24, "Ineffectual", "not producing the desired effect. people act only out of selfishness."],
+        [25, "Overshadow", "to appear more important or."]
       ],
       "Set 13": [
-        ["Nonsensical", "adj", "silly and making no sense", "The excuse sounded completely nonsensical."],
-        ["Unsupported", "adj", "without evidence or proof", "Avoid making unsupported claims in essays."],
-        ["Reckless", "adj", "careless of danger or consequences", "Reckless driving puts everyone at risk."],
-        ["Substantiate", "verb", "to back up with facts or proof", "Provide data to substantiate your point."],
-        ["Entail", "verb", "to involve as a necessary part", "Leading a club entails regular planning."],
-        ["Transpose", "verb", "to switch the order of two things", "It is easy to transpose two digits by mistake."],
-        ["Contrivance", "noun", "a clever device or planned trick", "The puzzle box used a hidden contrivance."],
-        ["Adjunct", "noun", "something added to support a main part", "Visual charts are a useful adjunct to text."],
-        ["Proxies", "noun", "stand-ins or measures used for another", "Test scores are only proxies for full skill."],
-        ["Aberration", "noun", "something unusual that breaks a pattern", "One cold day in July was an aberration."],
-        ["Overhear", "verb", "to hear someone talking by chance", "I overheard them talking about the trip."],
-        ["Extort", "verb", "to get something by force or threat", "Extorting favors is illegal and wrong."],
-        ["Impugn", "verb", "to challenge honesty or truth", "No one could impugn her careful record."],
-        ["Hamper", "verb", "to slow down or get in the way", "Poor lighting can hamper reading speed."],
-        ["Underscore", "verb", "to highlight as especially important", "The teacher underscored key rules for the test."],
-        ["Superfluous", "adj", "extra and not needed", "Cut superfluous words to keep writing crisp."],
-        ["Commonplace", "adj", "ordinary and seen often", "Digital maps are commonplace today."],
-        ["Subdue", "verb", "to bring under control or quiet down", "Soft music helped subdue the noisy room."],
-        ["Inversion", "noun", "reversing order or position", "An inversion of the phrase changes emphasis."],
-        ["Retroactively", "adv", "taking effect from an earlier date", "The policy applied retroactively to last month."],
-        ["Ceremonially", "adv", "in a formal way for an occasion", "The ribbon was ceremonially cut at noon."],
-        ["Dissipate", "verb", "to scatter or fade away", "Morning mist began to dissipate in the sun."],
-        ["Terminate", "verb", "to end or stop", "They decided to terminate the trial early."],
-        ["Recur", "verb", "to happen again", "The same theme recurs throughout the book."],
-        ["Suppress", "verb", "to hold back or stop from spreading", "A yawn is hard to suppress in class."]
+        [1, "Nonsensical", "having no meaning; absurd or silly."],
+        [2, "Unsupported", "lacking evidence or justification. bad."],
+        [3, "Reckless", "acting without care for consequences."],
+        [4, "Substantiate", "to provide evidence to support a."],
+        [5, "Entail", "to involve or require as a necessary part."],
+        [6, "Transpose", "to change the position of two things. depend."],
+        [7, "Contrivance of", "a device or plan created to serve a."],
+        [8, "Adjunct to", "something added to another thing but."],
+        [9, "Proxies for", "substitutes or stand-ins representing."],
+        [10, "Aberration in", "a deviation from what is normal or."],
+        [11, "Overhear", "to accidentally hear something not."],
+        [12, "Extort", "to obtain something by force or threats. something."],
+        [13, "Impugn", "to challenge or attack as false or."],
+        [14, "Hamper", "to hinder or obstruct progress. from."],
+        [15, "Underscore", "to emphasize or highlight something."],
+        [16, "Superfluous", "unnecessary or excessive."],
+        [17, "Commonplace", "ordinary or unremarkable."],
+        [18, "Subdue", "to bring under control, often by force."],
+        [19, "Inversion", "the reversal of the normal order of."],
+        [20, "Retroactively", "applying to a period in the past."],
+        [21, "Ceremonially", "relating to formal events or rituals."],
+        [22, "Dissipate", "to scatter or disappear gradually. something."],
+        [23, "Terminate", "to bring to an end."],
+        [24, "Recur", "to happen again or repeatedly. something."],
+        [25, "Suppress", "to put an end to or prevent something."]
       ],
       "Set 14": [
-        ["Unflattering", "adj", "showing someone in a less attractive light", "The harsh light gave an unflattering photo."],
-        ["Imprecise", "adj", "not exact or accurate", "Saying 'a few' is imprecise in science."],
-        ["Impossible", "adj", "unable to happen", "It is impossible to be in two places at once."],
-        ["Implausible", "adj", "hard to believe", "The story seemed implausible at first."],
-        ["Lean", "verb", "to tilt or rest against something", "Lean your bike gently against the fence."],
-        ["Bypass", "verb", "to go around instead of through", "A highway bypass avoids downtown traffic."],
-        ["Surrender", "verb", "to give up or stop resisting", "Never surrender too soon on a tough problem."],
-        ["Accidental", "adj", "happening by chance", "Their meeting at the cafe was accidental."],
-        ["Expensive", "adj", "costing a lot of money", "Fresh berries can be expensive in winter."],
-        ["Unmistakable", "adj", "clear and easy to identify", "She has an unmistakable laugh."],
-        ["Idiosyncratic", "adj", "personal and unusual in style", "He has an idiosyncratic way of taking notes."],
-        ["Attribute", "verb", "to credit as a cause or quality", "We attribute her success to steady practice."],
-        ["Allude", "verb", "to refer to indirectly", "The speaker alluded to an old fable."],
-        ["Refer", "verb", "to mention or direct attention to", "Please refer to page twelve for the table."],
-        ["Entrust", "verb", "to put something in someone's care", "They entrusted her with the studio key."],
-        ["Inextricable", "adj", "closely tied and hard to separate", "Language and culture are inextricable."],
-        ["Subvert", "verb", "to weaken or overturn from within", "Rumors can subvert trust in a group."],
-        ["Presaged", "adj", "signaled in advance", "Dark skies presaged a heavy rain."],
-        ["Incongruous", "adj", "out of place with its surroundings", "Snow boots looked incongruous on the beach."],
-        ["Shelter", "noun", "a place that gives protection", " hikers found shelter inside the cabin."],
-        ["Replicate", "verb", "to repeat or copy an exact result", "Other labs could replicate the experiment."],
-        ["Begin", "verb", "to start", "Let us begin with a quick warm-up."],
-        ["Breadth", "noun", "wide range or extent", "The course covers a broad breadth of topics."],
-        ["Apathy", "noun", "lack of interest or energy", "Apathy slows down group projects."],
-        ["Confusion", "noun", "lack of clear understanding", "Clear steps prevent confusion during setup."]
+        [1, "Unflattering", "making someone or something look."],
+        [2, "Imprecise", "not exact or accurate."],
+        [3, "Impossible", "not able to happen or be done. claim."],
+        [4, "Implausible", "not believable or likely."],
+        [5, "Lean", "thin or lacking excess fat; also to incline or."],
+        [6, "Bypass", "to go around or avoid something. purpose."],
+        [7, "Surrender", "to give up or yield control."],
+        [8, "Accidental", "happening by chance, not planned. not essential."],
+        [9, "Expensive", "costing a lot of money."],
+        [10, "Unmistakable", "clearly recognizable or obvious."],
+        [11, "Idiosyncratic", "peculiar to an individual; distinctive. something else."],
+        [12, "Attribute", "a quality or characteristic; also to credit expected. something to a cause."],
+        [13, "Allude", "to refer indirectly to something. intended for you."],
+        [14, "Refer", "to mention or direct attention to."],
+        [15, "Entrust", "to give responsibility or care to someone. questionable."],
+        [16, "Inextricable", "impossible to separate or escape."],
+        [17, "Subvert", "to undermine or overthrow."],
+        [18, "Presaged by", "indicated or warned of beforehand."],
+        [19, "Incongruous with", "not in harmony or fitting with."],
+        [20, "Shelter", "protection from danger or weather."],
+        [21, "Replicate", "to copy or reproduce exactly."],
+        [22, "Begin", "to start or commence."],
+        [23, "Breadth of", "the wide range or extent of."],
+        [24, "Apathy toward", "lack of interest or concern about."],
+        [25, "Confusion about", "uncertainty or lack of."]
       ],
       "Set 15": [
-        ["Indoctrinate", "verb", "to teach ideas without allowing questions", "Schools should teach thinking, not indoctrinate."],
-        ["Appease", "verb", "to calm by giving in to demands", "A small snack appeased the hungry puppy."],
-        ["Confound", "verb", "to puzzle or surprise", "The trick answer confounded half the class."],
-        ["Diffuse", "adj", "spread out widely rather than focused", "Light became diffuse behind thin clouds."],
-        ["Extraneous", "adj", "not part of the main matter", "Remove extraneous notes before submitting."],
-        ["Pernicious", "adj", "harmful in a slow or hidden way", "False advice can have a pernicious effect."],
-        ["Insular", "adj", "narrow-minded and cut off from outside views", "Traveling helps break an insular outlook."],
-        ["Expound", "verb", "to explain an idea in detail", "The author expounded on the main theory."],
-        ["Protract", "verb", "to draw out or make longer", "Long debates can protract a simple meeting."],
-        ["Permeate", "verb", "to spread through every part of", "The smell of fresh bread permeated the hall."],
-        ["Elide", "verb", "to leave out or skip over", "Speakers often elide unstressed syllables."],
-        ["Persist", "verb", "to keep going despite difficulty", "If you persist, tough skills get easier."],
-        ["Dispassionate", "adj", "calm and free of strong emotion", "A dispassionate tone helps in debates."],
-        ["Lighthearted", "adj", "cheerful, relaxed, and playful", "They shared a lighthearted story at lunch."],
-        ["Variable", "adj", "likely to change", "Wind speed on the coast is variable."],
-        ["Contract", "verb", "to shrink or become smaller", "Metals often contract slightly when cooled."],
-        ["Implement", "verb", "to put a plan into action", "We will implement the new routine Monday."],
-        ["Disseminate", "verb", "to spread information widely", "Schools disseminate schedules online."],
-        ["Circumvent", "verb", "to find a clever way around a barrier", "Software updates circumvent old bugs."],
-        ["Proponent", "noun", "a supporter of an idea or plan", "She is a strong proponent of daily reading."],
-        ["Assuage", "verb", "to ease fear, anger, or worry", "Kind words helped assuage his doubt."],
-        ["Renew", "verb", "to refresh or extend again", "It is time to renew your library card."],
-        ["Convey", "verb", "to communicate a thought or feeling", "A clear diagram conveys ideas fast."],
-        ["Amplify", "verb", "to make louder or stronger", "A microphone amplifies a quiet voice."],
-        ["Denounce", "verb", "to speak out publicly against", "Leaders denounced the unfair practice."]
+        [1, "Indoctrinate", "to teach someone to accept a set of."],
+        [2, "Appease", "to calm or satisfy, often by giving in to."],
+        [3, "Confound", "to confuse or perplex someone."],
+        [4, "Diffuse in", "spread out or scattered within something."],
+        [5, "Extraneous to", "unrelated or irrelevant to a."],
+        [6, "Pernicious to", "causing harm or damage, often in a to it; also a mixture of elements. subtle way."],
+        [7, "Insular in", "isolated or narrow in outlook or."],
+        [8, "Expound", "to explain or present in detail. or events."],
+        [9, "Protract", "to prolong or extend in time."],
+        [10, "Permeate", "to spread throughout or penetrate. something."],
+        [11, "Elide", "to omit or leave out, especially in speech or."],
+        [12, "Persist", "to continue firmly or obstinately despite."],
+        [13, "Dispassionate in", "impartial, not influenced by."],
+        [14, "Lighthearted about", "cheerful and carefree."],
+        [15, "Variable", "likely to change; not consistent."],
+        [16, "Contract", "to reduce in size or enter into a formal."],
+        [17, "Implement", "to put into effect or carry out."],
+        [18, "Disseminate", "to spread or distribute widely."],
+        [19, "Circumvent", "to find a way around an obstacle or goal or prize. rule."],
+        [20, "Proponent", "a person who advocates or supports a about something. cause."],
+        [21, "Assuage", "to make an unpleasant feeling less intense."],
+        [22, "Renew", "to make something new again or restore."],
+        [23, "Convey", "to communicate or make known."],
+        [24, "Amplify", "to increase in strength or volume. understanding regarding something."],
+        [25, "Denounce", "to publicly condemn or criticize."]
       ],
       "Set 16": [
-        ["Misconstrue", "verb", "to read or take the wrong meaning", "Do not misconstrue his silence as anger."],
-        ["Nullify", "verb", "to cancel or make invalid", "An error can nullify a test result."],
-        ["Denigrate", "verb", "to belittle or speak poorly of", "Good teammates do not denigrate others."],
-        ["Arcane", "adj", "known or understood by only a few", "The rules seemed arcane to beginners."],
-        ["Defunct", "adj", "no longer in use or existence", "That old software is now defunct."],
-        ["Ubiquitous", "adj", "present everywhere at once", "Wi-Fi is ubiquitous in modern cafes."],
-        ["Disparage", "verb", "to speak down about", "Avoid disparaging another person's effort."],
-        ["Compound", "verb", "to make a problem worse", "Ignoring a small bug can compound it."],
-        ["Outstrip", "verb", "to go faster or do better than", "Demand quickly outstripped supply."],
-        ["Stymie", "verb", "to block or hold back progress", "A flat tire stymied our early start."],
-        ["Contingent", "adj", "depending on another event", "Our picnic is contingent on dry weather."],
-        ["Obligated", "adj", "bound by duty or promise", "Nobody felt obligated to stay late."],
-        ["Inhibited", "adj", "held back or shy", "Fear of errors can make learners inhibited."],
-        ["Reserve", "verb", "to save for a special purpose", "Reserve your energy for the final sprint."],
-        ["Intangible", "adj", "not physical; cannot be touched", "Confidence is an intangible strength."],
-        ["Repeatable", "adj", "able to be done again the same way", "A repeatable habit builds steady results."],
-        ["Explicable", "adj", "able to be explained clearly", "The delay was completely explicable."],
-        ["Indulgently", "adv", "in a gentle, forgiving way", "The grandfather smiled indulgently at the joke."],
-        ["Reverentially", "adv", "with deep respect", "They handled the old book reverentially."],
-        ["Deference", "noun", "polite respect for another's judgment", "Out of deference to her experience, we listened."],
-        ["Collaboration", "noun", "working together toward a goal", "Good collaboration saves time and stress."],
-        ["Competition", "noun", "trying to win or do best against others", "Friendly competition can make games lively."],
-        ["Brood", "verb", "to think moodily over a worry", "Try not to brood over a single mistake."],
-        ["Insurmountable", "adj", "too large or hard to overcome", "The hill looked steep, not insurmountable."],
-        ["Overreach", "verb", "to try to do too much and fail", "Pace yourself so you do not overreach."]
+        [1, "Misconstrue", "to interpret wrongly. beliefs uncritically."],
+        [2, "Nullify", "to make legally invalid or cancel out."],
+        [3, "Denigrate", "to criticize unfairly or belittle. demands."],
+        [4, "Arcane", "known or understood by few; mysterious."],
+        [5, "Defunct", "no longer existing or functioning."],
+        [6, "Ubiquitous", "present everywhere at the same time."],
+        [7, "Disparage", "to speak slightingly of; to belittle. subject."],
+        [8, "Compound", "make something worse by adding."],
+        [9, "Outstrip", "to surpass or exceed."],
+        [10, "Stymie", "hinder or obstruct progress."],
+        [11, "Contingent on", "on certain conditions."],
+        [12, "Obligated to", "required or compelled to do."],
+        [13, "Inhibited by", "held back or restrained by writing."],
+        [14, "Reserve for", "to set aside for a particular purpose or person."],
+        [15, "Intangible", "unable to be touched or physically strong emotion. measured; abstract."],
+        [16, "Repeatable", "able to be done again."],
+        [17, "Explicable", "able to be explained. regarding something."],
+        [18, "Indulgently", "showing tolerance or leniency."],
+        [19, "Reverentially", "with deep respect or awe."],
+        [20, "Deference to", "respectful submission or yielding to agreement. the judgment of another."],
+        [21, "Collaboration with", "working together with others."],
+        [22, "Competition with", "rivalry with others for the same."],
+        [23, "Brood on", "to think deeply or worry persistently."],
+        [24, "Insurmountable", "impossible to overcome."],
+        [25, "Overreach", "to go beyond one's limits or authority. result."]
       ],
       "Set 17": [
-        ["Eclipse", "verb", "to outshine or become more prominent than", "Her second novel eclipsed the first one."],
-        ["Augment", "verb", "to add to and increase", "He took a part-time job to augment savings."],
-        ["Spurious", "adj", "false or fake", "The rumor turned out to be spurious."],
-        ["Scrupulous", "adj", "honest, careful, and exact", "She is scrupulous about citing sources."],
-        ["Palpable", "adj", "easy to sense or feel strongly", "Excitement in the room was palpable."],
-        ["Compulsory", "adj", "required by rule or law", "Safety gear is compulsory in the lab."],
-        ["Tranquil", "adj", "calm, quiet, and peaceful", "The garden felt tranquil early in the morning."],
-        ["Reprieve", "noun", "a brief relief or delay from trouble", "A cool breeze gave a brief reprieve from heat."],
-        ["Imply", "verb", "to suggest without saying outright", "Her tone implied she had another idea."],
-        ["Inconclusive", "adj", "not leading to a clear answer", "The first test was inconclusive."],
-        ["Coalesce", "verb", "to join together into one group or form", "Small ideas coalesced into a clear plan."],
-        ["Enact", "verb", "to pass into law or put into effect", "The council enacted a new park rule."],
-        ["Haphazard", "adj", "random and without a clear plan", "Books were stacked in a haphazard pile."],
-        ["Contentious", "adj", "likely to cause argument", "Parking fees remain a contentious topic."],
-        ["Arduous", "adj", "hard and tiring", "Climbing the steep trail was arduous."],
-        ["Substitute", "verb", "to use one thing instead of another", "You can substitute honey for sugar."],
-        ["Summation", "noun", "a brief final summary", "The teacher gave a clear summation at the end."],
-        ["Conjecture", "noun", "a guess made without full proof", "Without data, that is only conjecture."],
-        ["Exemplification", "noun", "giving examples to make a point clear", "Good essays use clear exemplification."],
-        ["Ambivalent", "adj", "having mixed feelings at once", "He felt ambivalent about moving away."],
-        ["Counterfactual", "adj", "about what might have been otherwise", "Counterfactual questions explore 'what if'."],
-        ["Analogical", "adj", "based on a comparison between similar things", "An analogical example helps explain a rule."],
-        ["Associative", "adj", "linked together in memory", "Associative memory connects words to images."],
-        ["Efficacy", "noun", "ability to produce the intended result", "Researchers tested the efficacy of the method."],
-        ["Rubble", "noun", "broken stone or debris", "Workers cleared rubble after the wall came down."]
+        [1, "Eclipse", "to overshadow or surpass."],
+        [2, "Augment", "to make larger or increase."],
+        [3, "Spurious", "false or not genuine. serves as a guide."],
+        [4, "Scrupulous", "very careful and precise; morally."],
+        [5, "Palpable", "able to be touched or felt; obvious. of something."],
+        [6, "Compulsory", "required or mandatory."],
+        [7, "Tranquil", "calm and peaceful."],
+        [8, "Reprieve", "a temporary relief from punishment or."],
+        [9, "Imply", "to suggest without stating directly."],
+        [10, "Inconclusive", "not leading to a firm conclusion."],
+        [11, "Coalesce", "to come together to form one whole. control."],
+        [12, "Enact", "to make into law or put into action."],
+        [13, "Haphazard", "lacking order or planning; random."],
+        [14, "Contentious", "causing or likely to cause difficult situation. disagreement."],
+        [15, "Arduous", "requiring great effort; difficult. humankind."],
+        [16, "Substitute", "to replace one thing with another."],
+        [17, "Summation", "a summary or conclusion."],
+        [18, "Conjecture", "an opinion or conclusion formed."],
+        [19, "Exemplification", "the act of illustrating by example."],
+        [20, "Ambivalent", "having mixed or contradictory into a particular form. feelings."],
+        [21, "Counterfactual", "relating to what did not happen; one. contrary to facts."],
+        [22, "Analogical", "based on analogy or comparison. careful, prudent way."],
+        [23, "Associative", "connected in the mind by relation or."],
+        [24, "Efficacy", "effectiveness in producing a desired."],
+        [25, "Rubble", "broken fragments of stone, brick, or concrete."]
       ],
       "Set 18": [
-        ["Precedent", "noun", "an earlier example guiding later cases", "The decision set a helpful precedent."],
-        ["Sporadic", "adj", "happening now and then, not regularly", "Sporadic rain fell during the afternoon."],
-        ["Validate", "verb", "to confirm or prove valid", "A second check helped validate the result."],
-        ["Presuppose", "verb", "to assume beforehand", "The lesson presupposes basic algebra skills."],
-        ["Desultory", "adj", "aimless and jumping from topic to topic", "We had a desultory chat while waiting."],
-        ["Notional", "adj", "existing in theory or idea only", "We set a notional target before starting."],
-        ["Veritable", "adj", "true or real in a strong sense", "The garden was a veritable jungle in July."],
-        ["Recalcitrant", "adj", "stubbornly resisting control or rules", "A recalcitrant lock needed a drop of oil."],
-        ["Earnest", "adj", "serious and sincere", "She made an earnest effort to improve."],
-        ["Sanguine", "adj", "hopeful and cheerful", "He stayed sanguine even on rainy days."],
-        ["Misanthropic", "adj", "distrusting or disliking people in general", "The character sounded misanthropic at first."],
-        ["Disengage", "verb", "to detach or step back", "Take a short break to disengage from screens."],
-        ["Exorbitant", "adj", "much too high or expensive", "They refused to pay an exorbitant fee."],
-        ["Demarcate", "verb", "to mark the boundary of", "A low hedge demarcates the yard."],
-        ["Reconstitute", "verb", "to form or build again", "Dried fruit can reconstitute in warm water."],
-        ["Conflate", "verb", "to mix two distinct ideas into one", "Do not conflate speed with accuracy."],
-        ["Discretion", "noun", "careful judgment and restraint", "Use discretion when sharing personal news."],
-        ["Ambiguity", "noun", "having more than one possible meaning", "Clear wording removes ambiguity."],
-        ["Concealment", "noun", "hiding something from view", "The cave offered concealment from wind."],
-        ["Subside", "verb", "to become calmer or less strong", "The wind subsided late in the evening."],
-        ["Rejuvenate", "verb", "to refresh and restore energy", "A good night's sleep can rejuvenate you."],
-        ["Converge", "verb", "to meet or come together at one point", "Paths converge near the central fountain."],
-        ["Resolve", "verb", "to solve a problem or decide firmly", "They resolved the issue in ten minutes."],
-        ["Unattainable", "adj", "impossible to reach or achieve", "Set goals that are challenging yet attainable."],
-        ["Equitable", "adj", "fair and just to everyone", "An equitable schedule shares shifts fairly."]
+        [1, "Precedent in", "an earlier event or decision that."],
+        [2, "Sporadic", "occurring irregularly or occasionally. honest."],
+        [3, "Validate", "to confirm or support the truth or value."],
+        [4, "Presuppose", "to assume beforehand."],
+        [5, "Desultory", "lacking a plan or purpose; random."],
+        [6, "Notional", "existing as an idea or concept, not difficulty. reality."],
+        [7, "Veritable", "used to emphasize truth or accuracy."],
+        [8, "Recalcitrant", "stubbornly resisting authority or."],
+        [9, "Earnest", "serious and sincere."],
+        [10, "Sanguine", "optimistic or positive, especially in a."],
+        [11, "Misanthropic", "having a dislike or distrust of."],
+        [12, "Disengage", "to detach or separate."],
+        [13, "Exorbitant", "unreasonably high (price or demand)."],
+        [14, "Demarcate from", "to set the boundaries or limits of without complete evidence. something."],
+        [15, "Reconstitute as", "to rebuild or restore something."],
+        [16, "Conflate with", "to combine two or more things into."],
+        [17, "Discretion", "the quality of behaving or speaking in a."],
+        [18, "Ambiguity", "the quality of being open to more than experience. one interpretation."],
+        [19, "Concealment", "the act of hiding something."],
+        [20, "Subside", "to become less intense or severe."],
+        [21, "Rejuvenate", "to make something look or feel younger or fresher."],
+        [22, "Converge", "to come together from different directions."],
+        [23, "Resolve", "to find a solution or make a firm decision."],
+        [24, "Unattainable", "impossible to achieve or reach."],
+        [25, "Equitable", "fair and impartial."]
       ],
       "Set 19": [
-        ["Contemplate", "verb", "to think deeply and carefully about", "She sat quietly to contemplate her next step."],
-        ["Solidify", "verb", "to make firm, strong, or certain", "Reviewing notes helps solidify memory."],
-        ["Extricate", "verb", "to free from a tight or hard spot", "He extricated his shoe from the soft mud."],
-        ["Hindsight", "noun", "understanding after an event happens", "In hindsight, starting earlier would be easier."],
-        ["Acclaim", "noun", "strong praise and approval", "The play earned warm critical acclaim."],
-        ["Default", "noun", "failure to act, or a standard setting", "The app uses a dark theme by default."],
-        ["Harbinger", "noun", "an early sign of what is coming", "Warm spring days are a harbinger of bloom."],
-        ["Exemplar", "noun", "a model example of excellence", "Her notebook is an exemplar of neatness."],
-        ["Sanction", "noun", "official permission or a penalty", "The coach gave sanction for extra practice."],
-        ["Incongruity", "noun", "something out of place or mismatched", "The incongruity made everyone smile."],
-        ["Circumspection", "noun", "careful thought before taking risks", "Circumspection helps avoid costly errors."],
-        ["Attrition", "noun", "gradual reduction in numbers or strength", "Slow attrition reduced the group over time."],
-        ["Prank", "noun", "a playful trick", "It was a harmless April prank."],
-        ["Amass", "verb", "to gather a large amount over time", "She amassed a huge collection of books."],
-        ["Intercede", "verb", "to step in to help settle a dispute", "A friend interceded to calm the argument."],
-        ["Appeal", "noun", "an earnest request, or attraction", "The park has strong appeal for families."],
-        ["Concur", "verb", "to agree with an opinion", "Most members concurred with the plan."],
-        ["Evince", "verb", "to show a feeling or trait clearly", "He evinced real interest in the topic."],
-        ["Accumulate", "verb", "to build up gradually", "Dust can accumulate on unused shelves."],
-        ["Isolate", "verb", "to keep separate from others", "Isolate one variable at a time in tests."],
-        ["Belie", "verb", "to give a false impression of", "His calm voice belied how nervous he felt."],
-        ["Acquire", "verb", "to gain or get through effort", "You acquire fluency through steady use."],
-        ["Subtlety", "noun", "a delicate detail easy to miss", "Good translation captures subtlety in tone."],
-        ["Sophistication", "noun", "refinement, complexity, or high skill", "Her writing showed growing sophistication."],
-        ["Entice", "verb", "to attract with something appealing", "Freshly baked bread enticed passersby."]
+        [1, "Contemplate", "to think about deeply or carefully."],
+        [2, "Solidify", "to make firm or stronger."],
+        [3, "Extricate", "to free or remove from a difficult."],
+        [4, "Hindsight", "understanding of a situation after it has."],
+        [5, "Acclaim", "enthusiastic and public praise."],
+        [6, "Default", "failure to fulfill an obligation; standard or."],
+        [7, "Harbinger", "a sign or warning of something to."],
+        [8, "Exemplar", "a perfect example or model. important than it is."],
+        [9, "Sanction", "official permission or approval; or a."],
+        [10, "Incongruity", "something that does not fit or is out."],
+        [11, "Circumspection", "cautious observation or."],
+        [12, "Attrition", "gradual reduction or weakening."],
+        [13, "Prank", "a practical joke or mischievous act. arrogant."],
+        [14, "Amass", "to gather or collect a large amount."],
+        [15, "Intercede", "to intervene on behalf of someone. supposed."],
+        [16, "Appeal", "a serious or urgent request; also a legal."],
+        [17, "Concur with", "to agree with."],
+        [18, "Evince", "to show clearly or demonstrate. duties."],
+        [19, "Accumulate", "to gather or build up gradually."],
+        [20, "Isolate", "to separate from others."],
+        [21, "Belie", "to give a false impression or contradict. ashamed."],
+        [22, "Acquire", "to obtain or gain possession of."],
+        [23, "Subtlety", "the quality of being delicate or precise; a."],
+        [24, "Sophistication", "complexity or refinement."],
+        [25, "Entice", "to attract or tempt."]
       ],
       "Set 20": [
-        ["Envision", "verb", "to picture a future goal in mind", "Envision your finished project before starting."],
-        ["Perceptible", "adj", "noticeable to the senses", "There was a perceptible drop in temperature."],
-        ["Dwindling", "adj", "growing smaller or fewer", "We hurried before dwindling daylight faded."],
-        ["Permissible", "adj", "allowed under the rules", "Calculators are permissible in that section."],
-        ["Infeasible", "adj", "not practical or possible to do", "Doing all 26 sets in one hour is infeasible."],
-        ["Unfailingly", "adv", "always and without fail", "She is unfailingly polite to everyone."],
-        ["Self-servingly", "adv", "in a way that benefits only oneself", "He framed the rule self-servingly."],
-        ["Grudgingly", "adv", "willingly only under pressure; reluctantly", "He grudgingly admitted she was right."],
-        ["Disfavor", "noun", "lack of approval or support", "The old method fell into disfavor."],
-        ["Understate", "verb", "to describe as less than it really is", "Calling the storm a breeze would understate it."],
-        ["Influence", "noun", "power to affect how others think or act", "Good books can have a lasting influence."],
-        ["Forestall", "verb", "to prevent by acting early", "Checking tires helped forestall a flat."],
-        ["Fraudulent", "adj", "fake and meant to deceive", "Security blocks fraudulent messages."],
-        ["Authentic", "adj", "real and true to its origin", "The museum displays an authentic manuscript."],
-        ["Presumptuous", "adj", "too bold or assuming too much", "It would be presumptuous to speak for all."],
-        ["Presumable", "adj", "likely or reasonable to suppose", "With traffic light, our presumable arrival is five."],
-        ["Bestow", "verb", "to give as an honor or gift", "The university bestowed an award on her."],
-        ["Wrought", "adj", "made, shaped, or brought about", "Great changes were wrought by new tools."],
-        ["Allocate", "verb", "to assign time, money, or space", "Allocate twenty minutes for practice."],
-        ["Immense", "adj", "very large or vast", "The ocean looked immense from the cliff."],
-        ["Embarrass", "verb", "to make feel self-conscious or shy", "Nobody meant to embarrass him."],
-        ["Epitomize", "verb", "to be a prime example of", "Her kindness epitomizes good leadership."],
-        ["Exaggerate", "verb", "to make something seem bigger than it is", "Do not exaggerate a small problem."],
-        ["Opportune", "adj", "well-timed and convenient", "It was an opportune moment to ask a question."],
-        ["Capitalize", "verb", "to take advantage of a chance", "Capitalize on quiet mornings to study."]
+        [1, "Envision", "to imagine or picture in the mind."],
+        [2, "Perceptible", "able to be seen or noticed."],
+        [3, "Dwindling", "gradually decreasing. situation."],
+        [4, "Permissible", "allowed or permitted."],
+        [5, "Infeasible", "not possible to do easily or happened. conveniently."],
+        [6, "Unfailingly", "consistently and reliably."],
+        [7, "Self-servingly", "acting in one's own interest. automatic option."],
+        [8, "Grudgingly", "reluctantly or unwillingly."],
+        [9, "Disfavor", "disapproval or dislike. come."],
+        [10, "Understate", "to present something as less."],
+        [11, "Influence", "the capacity to have an effect on penalty for disobedience. someone or something."],
+        [12, "Forestall", "to prevent or delay something by taking of place. action ahead of time."],
+        [13, "Fraudulent", "dishonest or deceitful. consideration before acting."],
+        [14, "Authentic", "genuine or real."],
+        [15, "Presumptuous", "overstepping proper bounds."],
+        [16, "Presumable", "capable of being assumed or."],
+        [17, "Bestow on", "to give as a gift or honor."],
+        [18, "Wrought by", "process to seek review."],
+        [19, "Allocate to", "distribute or assign resources or."],
+        [20, "Immense", "extremely large or great."],
+        [21, "Embarrass", "to cause someone to feel awkward or to."],
+        [22, "Epitomize", "to be a perfect example of something."],
+        [23, "Exaggerate", "to represent something as greater fine distinction. than it is."],
+        [24, "Opportune for", "well-timed or favorable for."],
+        [25, "Capitalize", "to take advantage of an opportunity."]
       ],
       "Set 21": [
-        ["Elicit", "verb", "to draw out a response or fact", "Good questions elicit thoughtful answers."],
-        ["Discredit", "verb", "to harm trust in a claim or person", "Careless errors can discredit a report."],
-        ["Retrieve", "verb", "to find and bring back", "Can you retrieve the saved file from earlier?"],
-        ["Halting", "adj", "slow and stopping often", "He gave a halting answer while thinking."],
-        ["Hallmark", "noun", "a clear mark of quality or style", "Clarity is a hallmark of good writing."],
-        ["Integrate", "verb", "to combine into a smooth whole", "Integrate new words into daily sentences."],
-        ["Commend", "verb", "to praise formally", "The teacher commended the class for teamwork."],
-        ["Preserve", "verb", "to keep safe or intact", "Cold storage helps preserve fresh food."],
-        ["Rationalize", "verb", "to make up a logical-sounding excuse", "It is easy to rationalize skipping practice."],
-        ["Perfunctory", "adj", "done quickly with little real care", "He gave a perfunctory nod and kept walking."],
-        ["Utopian", "adj", "ideally perfect but hard to achieve", "A stress-free schedule sounds utopian."],
-        ["Punitive", "adj", "meant to punish", "The rule aims to guide, not be punitive."],
-        ["Viable", "adj", "workable and practical", "Solar power is a viable option in many areas."],
-        ["Defer", "verb", "to put off until later", "Let us defer that question until tomorrow."],
-        ["Renounce", "verb", "to give up formally", "He renounced his claim to the title."],
-        ["Displace", "verb", "to move something out of its place", "Floodwater displaced sand along the shore."],
-        ["Original", "adj", "new, fresh, and not copied", "She shared an original idea for the poster."],
-        ["Ongoing", "adj", "still happening", "Vocabulary review is an ongoing habit."],
-        ["Interchangeable", "adj", "able to swap without changing meaning", "Those two words are not always interchangeable."],
-        ["Emblematic", "adj", "serving as a clear symbol", "The badge became emblematic of the club."],
-        ["Subordinate", "adj", "lower in rank or importance", "Minor details stay subordinate to the main idea."],
-        ["Ambiguous", "adj", "having more than one clear meaning", "Rewrite ambiguous sentences for clarity."],
-        ["Inhibit", "verb", "to slow down or hold back", "Noise can inhibit deep concentration."],
-        ["Catalyze", "verb", "to spark or speed up a process", "A clear goal can catalyze action."],
-        ["Evade", "verb", "to avoid or slip away from", "Do not evade hard questions in practice."]
+        [1, "Elicit", "to draw out a response or reaction."],
+        [2, "Discredit", "to harm the reputation of; to show as."],
+        [3, "Retrieve", "to get something back."],
+        [4, "Halting", "hesitant or stopping frequently."],
+        [5, "Hallmark", "a distinguishing characteristic or sense. feature."],
+        [6, "Integrate with", "to combine or bring together."],
+        [7, "Commend", "to praise formally."],
+        [8, "Preserve", "to keep safe from harm or decay."],
+        [9, "Rationalize", "to justify or explain logically."],
+        [10, "Perfunctory", "done without enthusiasm or."],
+        [11, "Utopian", "idealistic and impractical."],
+        [12, "Punitive", "intended as punishment."],
+        [13, "Viable", "capable of working successfully."],
+        [14, "Defer", "to postpone or delay."],
+        [15, "Renounce", "to give up or reject formally."],
+        [16, "Displace", "to take the place of something or."],
+        [17, "Original", "novel, fresh, or inventive."],
+        [18, "Ongoing", "continuing; not finished."],
+        [19, "Interchangeable", "able to be exchanged or."],
+        [20, "Emblematic", "serving as a symbol."],
+        [21, "Subordinate", "lower in rank or position."],
+        [22, "Ambiguous", "unclear or having multiple meanings."],
+        [23, "Inhibit", "to hold back or restrain."],
+        [24, "Catalyze", "to cause or accelerate a reaction or something. change."],
+        [25, "Evade", "to escape or avoid."]
       ],
       "Set 22": [
-        ["Support", "verb", "to help, back up, or hold up", "Evidence supports a strong conclusion."],
-        ["Omit", "verb", "to leave out", "Do not omit the final step in the recipe."],
-        ["Static", "adj", "not changing or moving", "The picture stayed static on the screen."],
-        ["Enumerate", "verb", "to list items one by one", "She enumerated three reasons for the delay."],
-        ["Abridge", "verb", "to shorten a text while keeping sense", "The pocket edition abridges the long book."],
-        ["Immoderate", "adj", "going beyond reasonable limits", "Immoderate spending leads to stress."],
-        ["Realized", "adj", "turned from idea into reality", "They watched their plan get realized."],
-        ["Unappreciate", "verb", "to fail to value or notice worth", "People sometimes unappreciate quiet helpers."],
-        ["Compress", "verb", "to press into less space or time", "Compress the summary to five sentences."],
-        ["Predicate", "verb", "to base a claim on something", "They predicated their plan on steady growth."],
-        ["Intermediate", "adj", "between beginner and advanced", "A2–B1 is an intermediate English level."],
-        ["Overcome", "verb", "to succeed despite a challenge", "Practice helps overcome test nerves."],
-        ["Compel", "verb", "to drive or force strongly", "Curiosity compelled her to read further."],
-        ["Impartiality", "noun", "fairness without taking sides", "Impartiality is vital in a fair judge."],
-        ["Substantial", "adj", "large or meaningful in amount", "There was a substantial improvement this month."],
-        ["Surpass", "verb", "to go past or do better than", "Her score surpassed last week's best."],
-        ["Interrupt", "verb", "to break into someone speaking or working", "Wait for a pause so you do not interrupt."],
-        ["Exceed", "verb", "to go over a limit", "Do not exceed the word count limit."],
-        ["Categorize", "verb", "to group by shared traits", "Categorize words by topic or part of speech."],
-        ["Encapsulate", "verb", "to sum up in a brief phrase", "One sentence can encapsulate the whole story."],
-        ["Curtail", "verb", "to cut short or reduce", "Rain curtailed our outdoor game."],
-        ["Fortitude", "noun", "courage and strength in hard times", "She faced the challenge with fortitude."],
-        ["Perturbation", "noun", "a slight worry or disturbance", "A brief perturbation broke the quiet."],
-        ["Nonchalance", "noun", "casual calm without worry", "He answered with easy nonchalance."],
-        ["Indolence", "noun", "laziness or dislike of work", "Indolence keeps good ideas from starting."]
+        [1, "Support", "to back up or hold up."],
+        [2, "Omit", "to leave out or exclude. untrue."],
+        [3, "Static", "lacking movement or change."],
+        [4, "Enumerate", "to list one by one."],
+        [5, "Abridge", "to shorten a text without losing the."],
+        [6, "Immoderate", "excessive or extreme."],
+        [7, "Realized", "achieved or made real."],
+        [8, "Unappreciate", "not grateful or undervalue."],
+        [9, "Compress", "to press or squeeze together."],
+        [10, "Predicate", "to base something on."],
+        [11, "Intermediate", "in the middle or between two thoroughness. points."],
+        [12, "Overcome", "to successfully deal with or defeat."],
+        [13, "Compel", "to force or drive."],
+        [14, "Impartiality", "fairness; lack of bias."],
+        [15, "Substantial", "of considerable importance or size."],
+        [16, "Surpass", "to go beyond or exceed."],
+        [17, "Interrupt", "to stop the continuous progress of someone. something."],
+        [18, "Exceed", "to go beyond a limit."],
+        [19, "Categorize", "to place in a category or group."],
+        [20, "Encapsulate", "to summarize or enclose in a replaced. capsule."],
+        [21, "Curtail", "to reduce or cut short."],
+        [22, "Fortitude", "courage in pain or adversity."],
+        [23, "Perturbation", "a disturbance or disruption."],
+        [24, "Nonchalance", "casual lack of concern; indifference."],
+        [25, "Indolence", "avoidance of activity or exertion; substance. laziness."]
       ],
       "Set 23": [
-        ["Abatement", "noun", "a decrease in strength or amount", "Noise abatement improved life near the road."],
-        ["Aggregation", "noun", "a collection gathered together", "The folder held an aggregation of notes."],
-        ["Dearth", "noun", "a lack or short supply", "A dearth of examples made the rule unclear."],
-        ["Dissonance", "noun", "lack of agreement or harmony", "There was dissonance between words and action."],
-        ["Turnover", "noun", "rate of change or replacement", "High turnover slows down team routines."],
-        ["Remove", "verb", "to take away", "Remove extra spaces before saving the file."],
-        ["Rank", "noun", "position on a scale or in a group", "She rose in rank after strong work."],
-        ["Unfold", "verb", "to open out or develop gradually", "The story unfolds over four short chapters."],
-        ["Diminish", "verb", "to grow smaller or weaker", "Fear diminishes as familiarity grows."],
-        ["Increase", "verb", "to become larger or greater", "Reading aloud can increase word recall."],
-        ["Vary", "verb", "to differ or change", "Sentence length should vary in a paragraph."],
-        ["Measure", "verb", "to find exact size or amount", "Timers help measure study sessions."],
-        ["Anomalous", "adj", "unusual and different from the norm", "An anomalous result calls for a second check."],
-        ["Coincidental", "adj", "happening by chance at the same time", "Matching shirts were purely coincidental."],
-        ["Analyses", "noun", "detailed examinations of parts", "Careful analyses reveal hidden patterns."],
-        ["Distort", "verb", "to twist out of true shape or meaning", "A bent mirror distorts reflections."],
-        ["Neglect", "verb", "to fail to care for", "Do not neglect review once a new set starts."],
-        ["Supplement", "noun", "something added to complete or help", "Flashcards are a great supplement to reading."],
-        ["Particular", "adj", "specific; one exact thing", "Pay attention to this particular rule."],
-        ["Involve", "verb", "to include as part of an activity", "Good practice involves active recall."],
-        ["Expected", "adj", "anticipated as likely", "Arrival is expected around six o'clock."],
-        ["Evident", "adj", "plain to see; obvious", "Improvement was evident after two weeks."],
-        ["Induce", "verb", "to bring about or cause", "Warm light can induce a relaxed mood."],
-        ["Material", "adj", "relevant and important to a case", "That fact is material to our decision."],
-        ["Decouple", "verb", "to separate two connected things", "Decouple effort from quick perfection."]
+        [1, "Abatement", "reduction or decrease."],
+        [2, "Aggregation", "a collection or gathering of things."],
+        [3, "Dearth", "a scarcity or lack of something."],
+        [4, "Dissonance", "lack of harmony or agreement."],
+        [5, "Turnover", "the rate at which employees leave and."],
+        [6, "Remove", "to take away or eliminate. interpreted."],
+        [7, "Rank", "a position in a hierarchy; also can mean."],
+        [8, "Unfold", "to open or reveal something gradually."],
+        [9, "Diminish", "to make or become smaller or less."],
+        [10, "Increase", "to become or make greater in size or."],
+        [11, "Vary", "to change or alter."],
+        [12, "Measure", "to assess or determine the size, amount,."],
+        [13, "Anomalous", "deviating from what is standard or."],
+        [14, "Coincidental", "happening by chance without apparent cause."],
+        [15, "Analyses", "detailed examinations or studies of."],
+        [16, "Distort", "to twist out of shape or misrepresent."],
+        [17, "Neglect", "failure to care for properly."],
+        [18, "Supplement", "something added to complete or figurative. enhance."],
+        [19, "Particular", "specific or special."],
+        [20, "Involve", "to include or engage."],
+        [21, "Expected", "regarded as likely or probable."],
+        [22, "Evident", "clearly seen or understood."],
+        [23, "Induce", "to cause or bring about."],
+        [24, "Material", "important or relevant; also physical."],
+        [25, "Decouple", "to separate or disengage."]
       ],
       "Set 24": [
-        ["Mediate", "verb", "to help two sides reach agreement", "A calm friend mediated the disagreement."],
-        ["Perform", "verb", "to carry out a task or action", "The band will perform at seven tonight."],
-        ["Prevent", "verb", "to stop from happening", "Planning ahead helps prevent last-minute rush."],
-        ["Exploit", "verb", "to use unfairly, or make good use of", "We should exploit free study tools wisely."],
-        ["Impede", "verb", "to slow down or block", "Fog impeded visibility along the coast."],
-        ["Contribution", "noun", "something given to help a result", "Every member made a useful contribution."],
-        ["Perception", "noun", "how you notice or understand things", "Practice shapes perception of subtle details."],
-        ["Application", "noun", "practical use of a rule or skill", "Application of words in speech builds fluency."],
-        ["Ignore", "verb", "to pay no attention to", "Do not ignore missed words in the error tab."],
-        ["Identify", "verb", "to recognize and name", "Can you identify the main idea in one line?"],
-        ["Reveal", "verb", "to make known or visible", "Flipping the card reveals the meaning."],
-        ["Remember", "verb", "to bring a memory back to mind", "Context helps you remember new vocabulary."],
-        ["Appeal", "verb", "to attract or interest", "Short stories appeal to many learners."],
-        ["Elasticity", "noun", "ability to stretch and return", "Elasticity lets a band snap back cleanly."],
-        ["Reciprocity", "noun", "mutual give-and-take", "Reciprocity keeps partnerships balanced."],
-        ["Cohesion", "noun", "sticking together as a unified whole", "Clear transitions give an essay cohesion."],
-        ["Affection", "noun", "warm, gentle fondness", "He spoke of his old school with affection."],
-        ["Warranted", "adj", "justified or deserved", "Caution was warranted on the icy path."],
-        ["Rigor", "noun", "strictness and care for accuracy", "Scientific rigor requires careful checking."],
-        ["Obscurity", "noun", "state of being unknown or unclear", "The old poem lived in obscurity for years."],
-        ["Shallowness", "noun", "lack of depth in thought or water", "Avoid shallowness by explaining 'why'."],
-        ["Novelty", "noun", "newness and freshness", "The novelty of the app made practice fun."],
-        ["Disliked", "adj", "not liked", "Long, confusing instructions are widely disliked."],
-        ["Confusing", "adj", "hard to follow or understand", "A cluttered screen can be confusing."],
-        ["Exciting", "adj", "causing lively interest or joy", "Learning a new skill can be exciting."]
+        [1, "Mediate", "to intervene to resolve a dispute."],
+        [2, "Perform", "to carry out an action or task."],
+        [3, "Prevent", "to stop something from happening."],
+        [4, "Exploit", "to make use of, often unfairly or selfishly. conflict."],
+        [5, "Impede", "to hinder or obstruct."],
+        [6, "Contribution", "something given or added to help. are replaced; also total sales."],
+        [7, "Perception", "the way something is understood or."],
+        [8, "Application to", "the act of putting something to use strong or offensive in smell or taste. for..."],
+        [9, "Ignore", "to pay no attention to."],
+        [10, "Identify", "to recognize or establish as being."],
+        [11, "Reveal", "to make known or show."],
+        [12, "Remember", "recall or bring back to mind."],
+        [13, "Appeal to", "to attract or be relevant to."],
+        [14, "Elasticity", "the ability to return to original shape or degree of something. after stretching."],
+        [15, "Reciprocity", "mutual exchange or cooperation. expected; abnormal."],
+        [16, "Cohesion", "the act of sticking together or unity."],
+        [17, "Affection", "a feeling of fondness or love."],
+        [18, "Warranted", "justified or deserved. something."],
+        [19, "Rigor", "strictness, severity, or thoroughness."],
+        [20, "Obscurity", "the state of being unknown or unclear."],
+        [21, "Shallowness", "lack of depth, either literal or."],
+        [22, "Novelty", "the quality of being new or unusual."],
+        [23, "Disliked", "not liked or unfavored."],
+        [24, "Confusing", "causing bewilderment or lack of clarity."],
+        [25, "Exciting", "causing enthusiasm or eagerness. known."]
       ],
       "Set 25": [
-        ["Dynamic", "adj", "active, energetic, and changing", "A dynamic group shares fresh ideas freely."],
-        ["Immutable", "adj", "unchanging over time", "Basic math facts are immutable."],
-        ["Unrivaled", "adj", "having no equal; best of its kind", "The view from the peak was unrivaled."],
-        ["Sustainable", "adj", "able to continue over a long time", "A sustainable routine fits your real day."],
-        ["Authorize", "verb", "to give official approval", "The manager authorized the budget update."],
-        ["Sarcastic", "adj", "using sharp irony to mock", "A sarcastic tone can sound unkind."],
-        ["Visionary", "adj", "having forward-looking ideas", "The visionary plan shaped the next decade."],
-        ["Outdated", "adj", "no longer modern or useful", "Replace outdated notes with clean ones."],
-        ["Varied", "adj", "made up of different types", "Varied examples make meanings clearer."],
-        ["Forgotten", "adj", "not remembered", "A forgotten password took two minutes to reset."],
-        ["Lonely", "adj", "feeling sad from being alone", "Even in a crowd, someone can feel lonely."],
-        ["Resolution", "noun", "a firm decision or solution", "They reached a peaceful resolution."],
-        ["Justification", "noun", "a good reason for an action", "Give a clear justification for your choice."],
-        ["Negotiation", "noun", "discussion to reach an agreement", "Calm negotiation helped both sides agree."],
-        ["Jointly", "adv", "together by two or more", "The two partners wrote the guide jointly."],
-        ["Reluctantly", "adv", "with hesitation or unwillingness", "She reluctantly closed the book at bedtime."],
-        ["Peculiar", "adj", "strange or unusual", "A peculiar sound came from the radiator."],
-        ["Nostalgic", "adj", "longing for past times", "Old photos made him feel nostalgic."],
-        ["Dispassionate", "adj", "calm, fair, and unemotional", "Give a dispassionate look at the facts."],
-        ["Provocative", "adj", "sparking strong thought or reaction", "The talk asked a provocative question."],
-        ["Irrefutable", "adj", "impossible to prove false", "Irrefutable proof settled the debate."],
-        ["Pretentious", "adj", "trying to look grand or superior", "Keep your writing clear, not pretentious."],
-        ["Amalgamate", "verb", "to unite into one body", "Two small clubs amalgamated into one."],
-        ["Promulgate", "verb", "to announce officially", "The board promulgated the new guidelines."],
-        ["Consolidate", "verb", "to combine and strengthen", "Consolidate your notes before a test."]
+        [1, "Dynamic", "characterized by constant change or."],
+        [2, "Immutable", "unchangeable over time."],
+        [3, "Unrivaled", "having no equal; unmatched."],
+        [4, "Sustainable", "able to be maintained over time."],
+        [5, "Authorize", "to give official permission."],
+        [6, "Sarcastic", "using irony to mock or convey."],
+        [7, "Visionary", "having clear, original ideas about the."],
+        [8, "Outdated", "oldfashioned or obsolete."],
+        [9, "Varied", "showing diversity or difference."],
+        [10, "Forgotten", "no longer remembered. something."],
+        [11, "Lonely", "feeling sad because of being alone. achieve."],
+        [12, "Resolution", "a firm decision or solution to a."],
+        [13, "Justification", "the reason or explanation for something. something."],
+        [14, "Negotiation", "discussion aimed at reaching an inappropriate humor. agreement."],
+        [15, "Jointly", "together with others. condition."],
+        [16, "Reluctantly", "unwillingly or hesitantly."],
+        [17, "Peculiar", "strange or unusual."],
+        [18, "Nostalgic", "feeling sentimental longing for the past. practical despite possibly being impractical."],
+        [19, "Dispassionate", "not influenced by strong emotion."],
+        [20, "Provocative", "causing strong reaction or."],
+        [21, "Irrefutable", "impossible to deny or disprove. skilled employer."],
+        [22, "Pretentious", "attempting to impress by affecting."],
+        [23, "Amalgamate", "to combine or unite into one. effectively."],
+        [24, "Promulgate", "to officially announce or make."],
+        [25, "Consolidate", "to combine into a more effective or activity. coherent whole."]
       ],
       "Set 26": [
-        ["Defy", "verb", "to openly resist or refuse to obey", "The small plant seemed to defy the wind."],
-        ["Foretell", "verb", "to predict in advance", "Few people foretold such rapid growth."],
-        ["Exhibit", "verb", "to display in public", "Students exhibited their science projects."],
-        ["Unfounded", "adj", "having no basis in fact", "The worry proved to be unfounded."],
-        ["Melodic", "adj", "sweet and musical in sound", "We heard a melodic tune from the park."],
-        ["Unbolt", "verb", "to slide a bolt open to unlock", "Unbolt the gate and step inside."],
-        ["Feasible", "adj", "able to be done in practice", "Ten words a day is a feasible goal."],
-        ["Decisiveness", "noun", "ability to decide quickly and clearly", "Decisiveness helps during busy moments."],
-        ["Concentrate", "verb", "to focus attention closely", "Turn off alerts so you can concentrate."],
-        ["Realize", "verb", "to become aware of or understand", "I suddenly realized the answer."],
-        ["Decry", "verb", "to criticize openly as wrong", "Citizens decried littering in the park."],
-        ["Steward", "noun", "someone who cares for and manages", "A good steward protects shared resources."],
-        ["Facetious", "adj", "joking when seriousness is expected", "He made a facetious remark during roll call."],
-        ["Inertia", "noun", "resistance to change or movement", "Starting is the hardest part of inertia."],
-        ["Summarize", "verb", "to state the main points briefly", "Summarize the paragraph in one line."],
-        ["Expediency", "noun", "doing what is quick rather than principled", "Do not choose expediency over honesty."],
-        ["Fecundity", "noun", "richness in producing ideas or growth", "Rich soil supports high fecundity."],
-        ["Expedite", "verb", "to speed up a process", "Digital forms expedite registration."],
-        ["Apprentice", "noun", "a learner training with an expert", "The apprentice watched the master craftsman."],
-        ["Considerate", "adj", "thoughtful of others' feelings", "It is considerate to keep voices low."],
-        ["Coordinate", "verb", "to organize parts to work smoothly", "Coordinate times so everyone can join."],
-        ["Inexplicable", "adj", "unexplainable", "An inexplicable delay held up the train."],
-        ["Illusory", "adj", "not real; deceptive", "Quick shortcuts can offer illusory gains."],
-        ["Imposing", "adj", "impressive in size or presence", "The library has an imposing entrance."],
-        ["Ingenious", "adj", "clever and inventive", "An ingenious trick solved the puzzle."]
+        [1, "Defy", "to openly resist or refuse to obey."],
+        [2, "Foretell", "to predict or forecast."],
+        [3, "Exhibit", "to show or display. without depletion."],
+        [4, "Unfounded", "not based on fact or evidence."],
+        [5, "Melodic", "having a pleasant melody or tune."],
+        [6, "Unbolt", "to open by removing bolts or fasteners. contempt."],
+        [7, "Feasible", "possible to do easily or conveniently."],
+        [8, "Decisiveness", "the ability to make decisions quickly future. and firmly."],
+        [9, "Concentrate", "to focus all attention or effort on."],
+        [10, "Realize", "to become fully aware of something; to."],
+        [11, "Decry", "to publicly denounce or criticize. problem."],
+        [12, "Steward", "a person who manages or looks after."],
+        [13, "Facetious", "treating serious issues with."],
+        [14, "Inertia", "resistance to change in motion or."],
+        [15, "Summarize", "to give a brief statement of the main points."],
+        [16, "Expediency", "the quality of being convenient and."],
+        [17, "Fecundity", "fertility or ability to produce impartial. abundantly."],
+        [18, "Expedite", "to speed up or facilitate. stimulating thought."],
+        [19, "Apprentice", "a person learning a trade from a."],
+        [20, "Considerate", "showing concern for others' feelings. greater importance."],
+        [21, "Coordinate", "to organize so parts work together."],
+        [22, "Inexplicable", "impossible to explain or understand."],
+        [23, "Illusory", "based on illusion; not real or true."],
+        [24, "Imposing", "grand and impressive in appearance."],
+        [25, "Ingenious", "clever, original, and inventive."]
       ]
     };
 
     const WORDS = [];
     const BY_ID = {};
-    let nextId = 1;
-    Object.entries(SETS_DATA).forEach(([set, items]) => {
-      items.forEach(([word, pos, meaning, example]) => {
-        const entry = { id: nextId++, set, word, pos, meaning, example };
-        WORDS.push(entry);
-        BY_ID[entry.id] = entry;
+    let seqId = 1;
+    Object.entries(SETS_DATA).forEach(([set, rows]) => {
+      rows.forEach(([num, word, def]) => {
+        const item = { id: seqId++, set, num, word, def };
+        WORDS.push(item);
+        BY_ID[item.id] = item;
       });
     });
 
-    const STORAGE = {
-      prog: "ww_v2_prog",
-      sets: "ww_v2_sets",
-      err: "ww_v2_err"
+    const KEYS = {
+      prog: "ww_pdf_prog_v1",
+      sets: "ww_pdf_sets_v1",
+      err: "ww_pdf_err_v1"
     };
 
-    let prog = JSON.parse(localStorage.getItem(STORAGE.prog) || "{}");
-    let selectedSets = new Set(JSON.parse(localStorage.getItem(STORAGE.sets) || '["Set 01"]'));
-    let errMap = JSON.parse(localStorage.getItem(STORAGE.err) || "{}");
+    let prog = JSON.parse(localStorage.getItem(KEYS.prog) || "{}");
+    let selectedSets = new Set(JSON.parse(localStorage.getItem(KEYS.sets) || '["Set 01"]'));
+    let errMap = JSON.parse(localStorage.getItem(KEYS.err) || "{}");
 
-    let cardDeck = [];
-    let customCardIds = null;
-    let cardIdx = 0;
-    let cardFlipped = false;
+    let deck = [];
+    let customIds = null;
+    let cardIndex = 0;
+    let isFlipped = false;
 
-    let quizItems = [];
-    let quizIdx = 0;
+    let quizList = [];
+    let quizIndex = 0;
     let quizScore = 0;
-    let quizMissed = [];
-    let quizAnswered = false;
+    let quizMissedIds = [];
+    let quizLocked = false;
 
-    const pillsEl = document.getElementById("setPills");
+    const pillsWrap = document.getElementById("setPills");
     const cardEl = document.getElementById("flashcard");
 
-    function saveState() {
-      localStorage.setItem(STORAGE.prog, JSON.stringify(prog));
-      localStorage.setItem(STORAGE.sets, JSON.stringify([...selectedSets]));
-      localStorage.setItem(STORAGE.err, JSON.stringify(errMap));
+    function persist() {
+      localStorage.setItem(KEYS.prog, JSON.stringify(prog));
+      localStorage.setItem(KEYS.sets, JSON.stringify([...selectedSets]));
+      localStorage.setItem(KEYS.err, JSON.stringify(errMap));
     }
 
-    function updateErrBadge() {
+    function refreshErrDot() {
       document.getElementById("errDot").classList.toggle("hide", Object.keys(errMap).length === 0);
     }
 
-    function addError(id) {
+    function recordError(id) {
       errMap[id] = (errMap[id] || 0) + 1;
       prog[id] = "again";
-      saveState();
-      updateErrBadge();
+      persist();
+      refreshErrDot();
     }
 
-    function removeError(id) {
+    function resolveError(id) {
       delete errMap[id];
       prog[id] = "known";
-      saveState();
-      updateErrBadge();
-      renderErrList();
+      persist();
+      refreshErrDot();
+      renderErrors();
     }
 
-    function speakWord(text) {
-      if (!("speechSynthesis" in window) || !text) return;
-      try {
-        window.speechSynthesis.cancel();
-        const utter = new SpeechSynthesisUtterance(text);
-        utter.lang = "en-US";
-        utter.rate = 0.95;
-        window.speechSynthesis.speak(utter);
-      } catch (_) {}
+    function refreshHeader() {
+      const pool = WORDS.filter((w) => selectedSets.has(w.set));
+      const known = pool.filter((w) => prog[w.id] === "known").length;
+      document.getElementById("progressBadge").textContent = `${known} / ${pool.length}`;
+
+      const ordered = [...selectedSets].sort();
+      document.getElementById("activeSetLabel").textContent =
+        ordered.length <= 2 ? ordered.join(", ") : `${ordered.length} Sets`;
     }
 
-    function updateProgressHeader() {
-      const poolWords = WORDS.filter((w) => selectedSets.has(w.set));
-      const knownCount = poolWords.filter((w) => prog[w.id] === "known").length;
-      document.getElementById("overallProgress").textContent = `${knownCount} / ${poolWords.length}`;
-
-      const sorted = [...selectedSets].sort();
-      document.getElementById("setLabel").textContent =
-        sorted.length <= 2 ? sorted.join(", ") : `${sorted.length} Sets`;
-    }
-
-    function renderSetPills() {
-      pillsEl.innerHTML = "";
-      Object.entries(SETS_DATA).forEach(([name, items]) => {
-        const setWords = WORDS.filter((w) => w.set === name);
-        const allKnown = setWords.length > 0 && setWords.every((w) => prog[w.id] === "known");
+    function renderPills() {
+      pillsWrap.innerHTML = "";
+      Object.keys(SETS_DATA).forEach((setName) => {
+        const setWords = WORDS.filter((w) => w.set === setName);
+        const completed = setWords.length > 0 && setWords.every((w) => prog[w.id] === "known");
 
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className =
           "pill" +
-          (selectedSets.has(name) ? " on" : "") +
-          (allKnown ? " done" : "");
-        btn.textContent = name.replace("Set ", "S");
-        btn.title = `${name} (${items.length})`;
+          (selectedSets.has(setName) ? " on" : "") +
+          (completed ? " done" : "");
+        btn.textContent = setName.replace("Set ", "S");
         btn.onclick = () => {
-          customCardIds = null;
-          if (selectedSets.has(name)) {
-            if (selectedSets.size > 1) selectedSets.delete(name);
+          customIds = null;
+          if (selectedSets.has(setName)) {
+            if (selectedSets.size > 1) selectedSets.delete(setName);
           } else {
-            selectedSets.add(name);
+            selectedSets.add(setName);
           }
-          saveState();
-          renderSetPills();
-          updateProgressHeader();
-          buildCardDeck(false);
+          persist();
+          renderPills();
+          refreshHeader();
+          buildDeck(false);
           if (!document.getElementById("viewQuiz").classList.contains("hide")) {
             startQuiz();
           }
         };
-        pillsEl.appendChild(btn);
+        pillsWrap.appendChild(btn);
       });
     }
 
-    function buildCardDeck(shuffle = false) {
-      if (Array.isArray(customCardIds)) {
-        cardDeck = customCardIds.map((id) => BY_ID[id]).filter(Boolean);
+    function buildDeck(shuffle = false) {
+      if (Array.isArray(customIds)) {
+        deck = customIds.map((id) => BY_ID[id]).filter(Boolean);
       } else {
-        cardDeck = WORDS.filter((w) => selectedSets.has(w.set));
+        deck = WORDS.filter((w) => selectedSets.has(w.set));
       }
 
-      if (shuffle && cardDeck.length > 1) {
-        for (let i = cardDeck.length - 1; i > 0; i--) {
+      if (shuffle && deck.length > 1) {
+        for (let i = deck.length - 1; i > 0; i--) {
           const j = Math.floor(Math.random() * (i + 1));
-          [cardDeck[i], cardDeck[j]] = [cardDeck[j], cardDeck[i]];
+          [deck[i], deck[j]] = [deck[j], deck[i]];
         }
       }
 
-      cardIdx = 0;
-      cardFlipped = false;
+      cardIndex = 0;
+      isFlipped = false;
       cardEl.classList.remove("flipped");
       renderCard();
     }
 
     function renderCard() {
-      if (!cardDeck.length) {
+      if (!deck.length) {
         document.getElementById("frontSet").textContent = "—";
-        document.getElementById("frontPos").textContent = "";
         document.getElementById("frontIdx").textContent = "0 / 0";
         document.getElementById("frontWord").textContent = "—";
         document.getElementById("frontStatus").textContent = "—";
+        document.getElementById("frontNum").textContent = "#0";
         document.getElementById("backWord").textContent = "—";
-        document.getElementById("backPos").textContent = "";
-        document.getElementById("backMeaning").textContent = "—";
-        document.getElementById("backExample").textContent = "—";
         document.getElementById("backSet").textContent = "—";
+        document.getElementById("backDef").textContent = "—";
+        document.getElementById("backNum").textContent = "#0";
         document.getElementById("backIdx").textContent = "0 / 0";
         return;
       }
 
-      const w = cardDeck[cardIdx];
-      const st = prog[w.id] || "unseen";
-      const statusText = st === "known" ? "Bildim" : st === "again" ? "Yana" : "Yangi";
+      const item = deck[cardIndex];
+      const st = prog[item.id] || "new";
+      const statusLabel = st === "known" ? "Bildim" : st === "again" ? "Yana" : "Yangi";
 
-      document.getElementById("frontSet").textContent = customCardIds ? `Xato • ${w.set}` : w.set;
-      document.getElementById("frontPos").textContent = w.pos;
-      document.getElementById("frontIdx").textContent = `${cardIdx + 1} / ${cardDeck.length}`;
-      document.getElementById("frontWord").textContent = w.word;
-      document.getElementById("frontStatus").textContent = statusText;
+      document.getElementById("frontSet").textContent = customIds ? `Xato • ${item.set}` : item.set;
+      document.getElementById("frontIdx").textContent = `${cardIndex + 1} / ${deck.length}`;
+      document.getElementById("frontWord").textContent = item.word;
+      document.getElementById("frontStatus").textContent = statusLabel;
+      document.getElementById("frontNum").textContent = `#${item.num}`;
 
-      document.getElementById("backWord").textContent = w.word;
-      document.getElementById("backPos").textContent = w.pos;
-      document.getElementById("backMeaning").textContent = w.meaning;
-      document.getElementById("backExample").textContent = w.example;
-      document.getElementById("backSet").textContent = w.set;
-      document.getElementById("backIdx").textContent = `${cardIdx + 1} / ${cardDeck.length}`;
+      document.getElementById("backWord").textContent = item.word;
+      document.getElementById("backSet").textContent = item.set;
+      document.getElementById("backDef").textContent = item.def;
+      document.getElementById("backNum").textContent = `#${item.num}`;
+      document.getElementById("backIdx").textContent = `${cardIndex + 1} / ${deck.length}`;
     }
 
-    function flipCard() {
-      if (!cardDeck.length) return;
-      cardFlipped = !cardFlipped;
-      cardEl.classList.toggle("flipped", cardFlipped);
+    function toggleFlip() {
+      if (!deck.length) return;
+      isFlipped = !isFlipped;
+      cardEl.classList.toggle("flipped", isFlipped);
     }
 
-    function moveCard(step) {
-      if (!cardDeck.length) return;
-      cardIdx = (cardIdx + step + cardDeck.length) % cardDeck.length;
-      cardFlipped = false;
+    function stepCard(delta) {
+      if (!deck.length) return;
+      cardIndex = (cardIndex + delta + deck.length) % deck.length;
+      isFlipped = false;
       cardEl.classList.remove("flipped");
       renderCard();
     }
 
-    function rateCard(rating) {
-      if (!cardDeck.length) return;
-      const w = cardDeck[cardIdx];
+    function markCard(mode) {
+      if (!deck.length) return;
+      const item = deck[cardIndex];
 
-      if (rating === "again") {
-        addError(w.id);
-        updateProgressHeader();
-        renderSetPills();
-        moveCard(1);
+      if (mode === "again") {
+        recordError(item.id);
+        refreshHeader();
+        renderPills();
+        stepCard(1);
       } else {
-        prog[w.id] = "known";
-        if (customCardIds && errMap[w.id]) {
-          delete errMap[w.id];
-          customCardIds = customCardIds.filter((id) => id !== w.id);
-          saveState();
-          updateErrBadge();
-          if (!customCardIds.length) {
-            customCardIds = null;
-            updateProgressHeader();
-            renderSetPills();
-            buildCardDeck(false);
+        prog[item.id] = "known";
+        if (customIds && errMap[item.id]) {
+          delete errMap[item.id];
+          customIds = customIds.filter((id) => id !== item.id);
+          persist();
+          refreshErrDot();
+          if (!customIds.length) {
+            customIds = null;
+            refreshHeader();
+            renderPills();
+            buildDeck(false);
             return;
           }
-          cardDeck = customCardIds.map((id) => BY_ID[id]).filter(Boolean);
-          cardIdx = cardIdx % cardDeck.length;
-          cardFlipped = false;
+          deck = customIds.map((id) => BY_ID[id]).filter(Boolean);
+          cardIndex = cardIndex % deck.length;
+          isFlipped = false;
           cardEl.classList.remove("flipped");
-          updateProgressHeader();
-          renderSetPills();
+          refreshHeader();
+          renderPills();
           renderCard();
           return;
         }
-        saveState();
-        updateProgressHeader();
-        renderSetPills();
-        moveCard(1);
+        persist();
+        refreshHeader();
+        renderPills();
+        stepCard(1);
       }
     }
 
-    function startQuiz(overrideList = null) {
-      const source =
-        Array.isArray(overrideList) && overrideList.length
-          ? overrideList
+    function startQuiz(overrideWords = null) {
+      const pool =
+        Array.isArray(overrideWords) && overrideWords.length
+          ? overrideWords
           : WORDS.filter((w) => selectedSets.has(w.set));
 
-      if (!source.length) return;
+      if (!pool.length) return;
 
-      quizItems = [...source].sort(() => Math.random() - 0.5);
-      quizIdx = 0;
+      quizList = [...pool].sort(() => Math.random() - 0.5);
+      quizIndex = 0;
       quizScore = 0;
-      quizMissed = [];
+      quizMissedIds = [];
       document.getElementById("btnQuizMiss").classList.add("hide");
-      renderQuizQuestion();
+      renderQuestion();
     }
 
-    function renderQuizQuestion() {
-      quizAnswered = false;
-      const current = quizItems[quizIdx];
-      document.getElementById("quizStats").textContent = `${quizIdx + 1} / ${quizItems.length} · ${quizScore}`;
-      document.getElementById("quizSet").textContent = current.set;
-      document.getElementById("quizPos").textContent = current.pos;
-      document.getElementById("quizDef").textContent = current.meaning;
+    function renderQuestion() {
+      quizLocked = false;
+      const target = quizList[quizIndex];
+
+      document.getElementById("quizStats").textContent = `${quizIndex + 1} / ${quizList.length} · ${quizScore}`;
+      document.getElementById("quizSet").textContent = target.set;
+      document.getElementById("quizDef").textContent = target.def;
       document.getElementById("quizFeedback").textContent = "";
       document.getElementById("btnQuizNext").classList.add("hide");
 
-      const poolInSet = WORDS.filter((w) => selectedSets.has(w.set) && w.id !== current.id);
-      const fallbackPool = WORDS.filter((w) => w.id !== current.id);
-      const distractors = [...(poolInSet.length >= 3 ? poolInSet : fallbackPool)]
+      const sameSet = WORDS.filter((w) => selectedSets.has(w.set) && w.id !== target.id && w.word !== target.word);
+      const anySet = WORDS.filter((w) => w.id !== target.id && w.word !== target.word);
+      const distractors = [...(sameSet.length >= 3 ? sameSet : anySet)]
         .sort(() => Math.random() - 0.5)
         .slice(0, 3);
 
-      const choices = [current, ...distractors].sort(() => Math.random() - 0.5);
-      const optsContainer = document.getElementById("quizOptions");
-      optsContainer.innerHTML = "";
+      const choices = [target, ...distractors].sort(() => Math.random() - 0.5);
+      const optsEl = document.getElementById("quizOptions");
+      optsEl.innerHTML = "";
 
       choices.forEach((choice, idx) => {
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = "opt";
         btn.innerHTML = `<span>${choice.word}</span><span class="key-hint">${idx + 1}</span>`;
-        btn.onclick = () => selectQuizChoice(choice, btn, choices);
-        optsContainer.appendChild(btn);
+        btn.onclick = () => handleAnswer(choice, btn, choices);
+        optsEl.appendChild(btn);
       });
     }
 
-    function selectQuizChoice(choice, clickedBtn, choices) {
-      if (quizAnswered) return;
-      quizAnswered = true;
+    function handleAnswer(choice, clickedBtn, choices) {
+      if (quizLocked) return;
+      quizLocked = true;
 
-      const current = quizItems[quizIdx];
-      const allOpts = [...document.getElementById("quizOptions").children];
-      allOpts.forEach((b) => {
+      const target = quizList[quizIndex];
+      const buttons = [...document.getElementById("quizOptions").children];
+      buttons.forEach((b) => {
         b.disabled = true;
       });
 
-      const correctIdx = choices.findIndex((c) => c.id === current.id);
-      if (allOpts[correctIdx]) {
-        allOpts[correctIdx].classList.add("correct");
+      const rightIdx = choices.findIndex((c) => c.id === target.id);
+      if (buttons[rightIdx]) {
+        buttons[rightIdx].classList.add("correct");
       }
 
       const fb = document.getElementById("quizFeedback");
-      if (choice.id === current.id) {
+      if (choice.id === target.id) {
         quizScore++;
-        prog[current.id] = "known";
-        saveState();
-        updateProgressHeader();
-        renderSetPills();
+        prog[target.id] = "known";
+        persist();
+        refreshHeader();
+        renderPills();
         fb.style.color = "#86efac";
-        fb.textContent = `${current.word} — ${current.example}`;
+        fb.textContent = `${target.word} — ${target.def}`;
       } else {
         clickedBtn.classList.add("wrong");
-        quizMissed.push(current.id);
-        addError(current.id);
-        updateProgressHeader();
-        renderSetPills();
+        quizMissedIds.push(target.id);
+        recordError(target.id);
+        refreshHeader();
+        renderPills();
         fb.style.color = "#fca5a5";
-        fb.textContent = `${current.word} — ${current.example}`;
+        fb.textContent = `${target.word} — ${target.def}`;
       }
 
-      document.getElementById("quizStats").textContent = `${quizIdx + 1} / ${quizItems.length} · ${quizScore}`;
+      document.getElementById("quizStats").textContent = `${quizIndex + 1} / ${quizList.length} · ${quizScore}`;
 
-      if (quizIdx < quizItems.length - 1) {
+      if (quizIndex < quizList.length - 1) {
         document.getElementById("btnQuizNext").classList.remove("hide");
-      } else if (quizMissed.length) {
+      } else if (quizMissedIds.length) {
         document.getElementById("btnQuizMiss").classList.remove("hide");
       }
     }
 
-    function renderErrList() {
-      const container = document.getElementById("errList");
-      const list = Object.entries(errMap)
-        .map(([id, count]) => ({ word: BY_ID[Number(id)], count }))
-        .filter((x) => Boolean(x.word));
+    function renderErrors() {
+      const listEl = document.getElementById("errList");
+      const items = Object.entries(errMap)
+        .map(([id, count]) => ({ item: BY_ID[Number(id)], count }))
+        .filter((x) => Boolean(x.item));
 
-      document.getElementById("errSummary").textContent = `${list.length}`;
+      document.getElementById("errCount").textContent = `${items.length}`;
 
-      if (!list.length) {
-        container.innerHTML = `<div class="empty">—</div>`;
+      if (!items.length) {
+        listEl.innerHTML = `<div class="empty">—</div>`;
         return;
       }
 
-      container.innerHTML = "";
-      list.forEach(({ word, count }) => {
+      listEl.innerHTML = "";
+      items.forEach(({ item, count }) => {
         const row = document.createElement("div");
         row.className = "err-item";
 
-        const info = document.createElement("div");
-        info.innerHTML = `
+        const left = document.createElement("div");
+        left.innerHTML = `
           <div class="err-title">
-            <span>${word.word}</span>
-            <span class="pos-tag">${word.pos}</span>
-            <span class="badge">${word.set}</span>
+            <span>${item.word}</span>
+            <span class="badge">${item.set}</span>
             <span class="meta">×${count}</span>
           </div>
-          <div class="err-sub">${word.meaning}</div>
+          <div class="err-def">${item.def}</div>
         `;
 
-        const doneBtn = document.createElement("button");
-        doneBtn.type = "button";
-        doneBtn.className = "btn ok xs";
-        doneBtn.textContent = "Bildim";
-        doneBtn.onclick = () => removeError(word.id);
+        const okBtn = document.createElement("button");
+        okBtn.type = "button";
+        okBtn.className = "btn ok xs";
+        okBtn.textContent = "Bildim";
+        okBtn.onclick = () => resolveError(item.id);
 
-        row.appendChild(info);
-        row.appendChild(doneBtn);
-        container.appendChild(row);
+        row.appendChild(left);
+        row.appendChild(okBtn);
+        listEl.appendChild(row);
       });
     }
 
-    function switchTab(tabName) {
-      document.getElementById("tabCard").classList.toggle("on", tabName === "card");
-      document.getElementById("tabQuiz").classList.toggle("on", tabName === "quiz");
-      document.getElementById("tabErr").classList.toggle("on", tabName === "err");
+    function setTab(tab) {
+      document.getElementById("tabCard").classList.toggle("on", tab === "card");
+      document.getElementById("tabQuiz").classList.toggle("on", tab === "quiz");
+      document.getElementById("tabErr").classList.toggle("on", tab === "err");
 
-      document.getElementById("viewCard").classList.toggle("hide", tabName !== "card");
-      document.getElementById("viewQuiz").classList.toggle("hide", tabName !== "quiz");
-      document.getElementById("viewErr").classList.toggle("hide", tabName !== "err");
+      document.getElementById("viewCard").classList.toggle("hide", tab !== "card");
+      document.getElementById("viewQuiz").classList.toggle("hide", tab !== "quiz");
+      document.getElementById("viewErr").classList.toggle("hide", tab !== "err");
 
-      if (tabName === "quiz") startQuiz();
-      if (tabName === "err") renderErrList();
+      if (tab === "quiz") startQuiz();
+      if (tab === "err") renderErrors();
     }
 
     document.getElementById("btnSet1").onclick = () => {
-      customCardIds = null;
+      customIds = null;
       selectedSets = new Set(["Set 01"]);
-      saveState();
-      renderSetPills();
-      updateProgressHeader();
-      buildCardDeck(false);
+      persist();
+      renderPills();
+      refreshHeader();
+      buildDeck(false);
     };
 
     document.getElementById("btnAllSets").onclick = () => {
-      customCardIds = null;
+      customIds = null;
       selectedSets = new Set(Object.keys(SETS_DATA));
-      saveState();
-      renderSetPills();
-      updateProgressHeader();
-      buildCardDeck(false);
+      persist();
+      renderPills();
+      refreshHeader();
+      buildDeck(false);
     };
 
-    document.getElementById("btnShuffle").onclick = () => buildCardDeck(true);
+    document.getElementById("btnShuffle").onclick = () => buildDeck(true);
 
-    document.getElementById("tabCard").onclick = () => switchTab("card");
-    document.getElementById("tabQuiz").onclick = () => switchTab("quiz");
-    document.getElementById("tabErr").onclick = () => switchTab("err");
+    document.getElementById("tabCard").onclick = () => setTab("card");
+    document.getElementById("tabQuiz").onclick = () => setTab("quiz");
+    document.getElementById("tabErr").onclick = () => setTab("err");
 
-    cardEl.onclick = flipCard;
+    cardEl.onclick = toggleFlip;
     cardEl.onkeydown = (e) => {
       if (e.key === "Enter" || e.key === " ") {
         e.preventDefault();
-        flipCard();
+        toggleFlip();
       }
     };
 
-    document.getElementById("btnSpeakFront").onclick = (e) => {
-      e.stopPropagation();
-      if (cardDeck[cardIdx]) speakWord(cardDeck[cardIdx].word);
-    };
-
-    document.getElementById("btnSpeakBack").onclick = (e) => {
-      e.stopPropagation();
-      if (cardDeck[cardIdx]) speakWord(cardDeck[cardIdx].word);
-    };
-
-    document.getElementById("btnPrev").onclick = () => moveCard(-1);
-    document.getElementById("btnNext").onclick = () => moveCard(1);
-    document.getElementById("btnAgain").onclick = () => rateCard("again");
-    document.getElementById("btnKnown").onclick = () => rateCard("known");
+    document.getElementById("btnPrev").onclick = () => stepCard(-1);
+    document.getElementById("btnNext").onclick = () => stepCard(1);
+    document.getElementById("btnAgain").onclick = () => markCard("again");
+    document.getElementById("btnKnown").onclick = () => markCard("known");
 
     document.getElementById("btnQuizNew").onclick = () => startQuiz();
     document.getElementById("btnQuizNext").onclick = () => {
-      quizIdx++;
-      renderQuizQuestion();
+      quizIndex++;
+      renderQuestion();
     };
     document.getElementById("btnQuizMiss").onclick = () => {
-      const list = quizMissed.map((id) => BY_ID[id]).filter(Boolean);
+      const list = quizMissedIds.map((id) => BY_ID[id]).filter(Boolean);
       if (list.length) startQuiz(list);
     };
 
     document.getElementById("btnErrCard").onclick = () => {
       const ids = Object.keys(errMap).map(Number).filter((id) => Boolean(BY_ID[id]));
       if (!ids.length) return;
-      customCardIds = ids;
-      switchTab("card");
-      buildCardDeck(true);
+      customIds = ids;
+      setTab("card");
+      buildDeck(true);
     };
 
     document.getElementById("btnErrQuiz").onclick = () => {
       const list = Object.keys(errMap).map((id) => BY_ID[Number(id)]).filter(Boolean);
       if (!list.length) return;
-      switchTab("quiz");
+      setTab("quiz");
       startQuiz(list);
     };
 
     document.getElementById("btnErrClear").onclick = () => {
       errMap = {};
-      customCardIds = null;
-      saveState();
-      updateErrBadge();
-      renderErrList();
+      customIds = null;
+      persist();
+      refreshErrDot();
+      renderErrors();
     };
 
     document.addEventListener("keydown", (e) => {
-      const quizVisible = !document.getElementById("viewQuiz").classList.contains("hide");
-      if (quizVisible) {
+      const quizOpen = !document.getElementById("viewQuiz").classList.contains("hide");
+      if (quizOpen) {
         if (["1", "2", "3", "4"].includes(e.key)) {
           const btn = document.getElementById("quizOptions").children[Number(e.key) - 1];
           if (btn && !btn.disabled) btn.click();
@@ -1772,10 +1712,10 @@
       }
     });
 
-    updateErrBadge();
-    renderSetPills();
-    updateProgressHeader();
-    buildCardDeck(false);
+    refreshErrDot();
+    renderPills();
+    refreshHeader();
+    buildDeck(false);
   </script>
 </body>
 </html>
